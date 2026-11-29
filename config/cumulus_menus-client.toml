@@ -1,7 +1,9 @@
-#Ajuste de MineFactory: sin los botones de Cumulus (librería de The Aether) arriba a la derecha del menú principal.
 [Menu]
-	enable_menu_list_button = false
+	"Enable Menu API" = true
+	"Active Menu" = "cumulus_menus:minecraft"
+	"Enables menu selection button" = false
 
 ["World Preview"]
-	enable_world_preview_button = false
-	enable_quick_load_button = false
+	"Enables world preview" = false
+	"Enables toggle world button" = false
+	"Enables quick load button" = false

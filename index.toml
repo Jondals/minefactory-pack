@@ -10,7 +10,7 @@ hash = "db4562a8fe8cced3d19f6273f06db473ecc9abc0833b9fc6641db33cbbb8bdcb"
 
 [[files]]
 file = "config/aether-client.toml"
-hash = "95e8443a176231b3d25d39034ad46dd453d4aba44bd9ee78fe6f4f92376886b6"
+hash = "f1407d200ce63af8e3a782dd51f1a28cc18a07de0592d88801902f948f84023b"
 
 [[files]]
 file = "config/create-client.toml"
@@ -18,11 +18,11 @@ hash = "0699da5ba72be821f7964d9a90b6fd9ac0b48b971f7b607af55ec5bd504a9671"
 
 [[files]]
 file = "config/cumulus_menus-client.toml"
-hash = "3047970ae2e44b4e85c02688fee8c3df8b954a5cf914069dfcc9c20e4b83bd74"
+hash = "82fd0c7badab53a2803c5fbc766cc6ebd8af6d5d7aa8b8ecc1de9e81870bf31d"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "a0a8669d1d668c34df4e35fe7087ef672ff6cd35fefe097c8958e7c941389909"
+hash = "e5b98d5adea46dde06d31cce678ee7458044fd4de2b60233e24fb9dbd82323bf"
 
 [[files]]
 file = "config/drippyloadingscreen/customization/minefactory_loading.txt"
@@ -46,7 +46,7 @@ hash = "3aef61271bfb902f76997594ac77e12757a47e9bb4939f7d58dfe0b0a5d0e2a9"
 
 [[files]]
 file = "config/fancymenu/assets/icon.png"
-hash = "f1de6e19091500f9280cb4a74188ae4954623b09a7d9ee836f3151a931ce06ec"
+hash = "73b3cc98a86d778f2232a4090cfdfd9cd1ea408ba92d27ce9712d7ec5a3a7ab1"
 
 [[files]]
 file = "config/fancymenu/assets/intro.mp4"
@@ -106,7 +106,7 @@ hash = "be27fef411cba257a6b4fcb5e750f30213762b13bd0826be17030eeb7cfcea79"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "d1d2efe3fc2783e466994cd9646b6cbba111389f00f9a50c178d2c8bb736ce10"
+hash = "f035d7f897f3ddc69b7ade04b0dd2a65668df6c4d2ec3f99847e4f59e38a58cc"
 
 [[files]]
 file = "config/fml.toml"
@@ -1836,7 +1836,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "e666e398b550d5720947f7b3255980386d6ef030c6a878721fa16143c0cdae5e"
+hash = "5436ac58906c5eb870d3b75fb79b36d6a79ba55e32bb6ee3f198fe6d519b8b86"
 metafile = true
 
 [[files]]
@@ -1946,12 +1946,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "7d386f0b8631b2c4525df73f9b5e92d18b12390da1b4c734c3c68ab32eb43309"
+hash = "7ece7b8e65ac74bc1c705a3e25948ce5772c26ddf148514f29d90920ca1c3866"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "7a4a1168bd7c0ccb003a9612d9f119c6b9b4a8093bed048ff9c05e7d11651336"
+hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
 
 [[files]]

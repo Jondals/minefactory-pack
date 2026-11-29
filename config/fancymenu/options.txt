@@ -7,3 +7,9 @@ B:game_intro_fade_out = 'true';
 B:game_intro_ignore_animation_loops = 'true';
 F:game_intro_volume = '1.0';
 S:game_intro_sound_channel = 'master';
+
+
+##[customization]
+
+B:show_customization_overlay = 'false';
+B:modpack_mode = 'true';
