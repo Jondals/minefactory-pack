@@ -12,4 +12,3 @@ S:game_intro_sound_channel = 'master';
 ##[customization]
 
 B:show_customization_overlay = 'false';
-B:modpack_mode = 'true';
