@@ -1,0 +1,117 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01b_supervivencia"
+	group: "A28261F73C539940"
+	icon: { count: 1, id: "minecraft:iron_pickaxe" }
+	id: "B25BECAD979B9418"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3D10B968C8643943"]
+			id: "CEE3476D5856488B"
+			rewards: [
+				{ id: "70F75034942C0876", type: "xp", xp: 15 }
+				{ count: 8, id: "2F9F2C6B470E4E89", item: { count: 1, id: "minecraft:bread" }, type: "item" }
+			]
+			tasks: [
+				{ id: "A3CAED3FEFFE7F1B", item: { count: 1, id: "minecraft:stone_pickaxe" }, type: "item" }
+				{ id: "CD9469CFC0ABB0F1", item: { count: 1, id: "minecraft:torch" }, type: "item", count: 32L }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["CEE3476D5856488B"]
+			id: "EE19DDA22C5B65B0"
+			rewards: [
+				{ id: "64185C701C37E7F3", type: "xp", xp: 30 }
+			]
+			tasks: [
+				{ id: "923726660CD7715C", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item", count: 24L }
+				{ id: "3D09FF2A3EDC13D1", item: { count: 1, id: "minecraft:iron_pickaxe" }, type: "item" }
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["EE19DDA22C5B65B0"]
+			id: "262EBACB9F5933E1"
+			rewards: [
+				{ id: "8FF0D3431D8DCAAE", type: "xp", xp: 30 }
+			]
+			tasks: [
+				{ id: "A29E23194CDE4560", item: { count: 1, id: "minecraft:iron_chestplate" }, type: "item" }
+				{ id: "9DCC7B11B3E6AC93", item: { count: 1, id: "minecraft:shield" }, type: "item" }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["262EBACB9F5933E1"]
+			id: "AE3D8AEB9A029740"
+			rewards: [
+				{ id: "DB0369E2D38E0630", type: "xp", xp: 20 }
+			]
+			tasks: [
+				{ id: "7F2D3EC15E7C6758", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item", count: 16L }
+				{ id: "A81A3A6AD8F69B81", item: { count: 1, id: "minecraft:bucket" }, type: "item" }
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["AE3D8AEB9A029740"]
+			id: "8B5B7D927D4315BB"
+			rewards: [
+				{ id: "90D033251135D2BD", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "E4DC7475B93C774F", item: { count: 1, id: "minecraft:diamond" }, type: "item", count: 5L }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["8B5B7D927D4315BB"]
+			id: "66665A88D4EA9D2A"
+			rewards: [
+				{ id: "603BDAD934E3D00A", type: "xp", xp: 50 }
+				{ count: 16, id: "4402DB8E4833A2CB", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }
+			]
+			tasks: [
+				{ id: "27947FF6F28883EA", item: { count: 1, id: "minecraft:enchanting_table" }, type: "item" }
+				{ id: "4355EC7ED7719030", item: { count: 1, id: "minecraft:bookshelf" }, type: "item", count: 15L }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66665A88D4EA9D2A"]
+			id: "40C31FAB86F6613A"
+			rewards: [
+				{ id: "EBBDD586504B6CE6", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "4435D826F679744D", item: { count: 1, id: "minecraft:brewing_stand" }, type: "item" }
+				{ id: "AF578B405985B7E7", item: { count: 1, id: "minecraft:glass_bottle" }, type: "item", count: 6L }
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["40C31FAB86F6613A"]
+			id: "143CFA362DB8F4DA"
+			rewards: [
+				{ id: "F6402F3651F7688A", type: "xp", xp: 50 }
+				{ count: 1, id: "35968874DF9AF0DA", item: { count: 1, id: "minecraft:flint_and_steel" }, type: "item" }
+			]
+			tasks: [
+				{ id: "F3EE6A70DF6DE5D4", item: { count: 1, id: "minecraft:obsidian" }, type: "item", count: 10L }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+	]
+}

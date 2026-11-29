@@ -5,11 +5,11 @@
 	group: "A28261F73C539940"
 	icon: { count: 1, id: "create:andesite_alloy" }
 	id: "E55FFB9334029483"
-	order_index: 6
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3D10B968C8643943"]
+			dependencies: ["143CFA362DB8F4DA"]
 			id: "CF885664868F6C2E"
 			rewards: [
 				{ id: "E628FB053FF626AA", type: "xp", xp: 20 }

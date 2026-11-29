@@ -1,0 +1,114 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02b_fluidos"
+	group: "A28261F73C539940"
+	icon: { count: 1, id: "create:fluid_tank" }
+	id: "D6FB825D8CAFC293"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["F0B5591F85213967"]
+			id: "E8CB9CE2C1FCE078"
+			rewards: [
+				{ id: "1522C245D9382DFC", type: "xp", xp: 30 }
+			]
+			tasks: [
+				{ id: "AB519C681A01B570", item: { count: 1, id: "create:copper_casing" }, type: "item", count: 8L }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["E8CB9CE2C1FCE078"]
+			id: "4A8C06A2C8AB4129"
+			rewards: [
+				{ id: "A2360176AE0ED50E", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "8486CE79EA325073", item: { count: 1, id: "create:fluid_pipe" }, type: "item", count: 16L }
+				{ id: "179653BEE5CF6E82", item: { count: 1, id: "create:mechanical_pump" }, type: "item" }
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A8C06A2C8AB4129"]
+			id: "ECDE2A41095ECF50"
+			rewards: [
+				{ id: "22D3DDF10405BEF5", type: "xp", xp: 30 }
+			]
+			tasks: [
+				{ id: "8C7FBEF7DD933449", item: { count: 1, id: "create:fluid_tank" }, type: "item", count: 4L }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["ECDE2A41095ECF50"]
+			id: "0A8E9BEBB3F17B33"
+			rewards: [
+				{ id: "F0C1752E7A3FBF48", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "B08290C4C52294A9", item: { count: 1, id: "create:spout" }, type: "item" }
+				{ id: "CBB94B7C84B2C9CD", item: { count: 1, id: "create:item_drain" }, type: "item" }
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A8E9BEBB3F17B33"]
+			id: "DF5D41EADE291AFF"
+			rewards: [
+				{ id: "ABBF58DFDECEC0FE", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "D495A9A3899F8090", item: { count: 1, id: "create:hose_pulley" }, type: "item" }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["DF5D41EADE291AFF"]
+			id: "A9E21151C59882E2"
+			rewards: [
+				{ id: "8A4E2AC519E036AC", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "7C9E5C3E3E87A632", item: { count: 1, id: "create:smart_fluid_pipe" }, type: "item", count: 2L }
+				{ id: "8B0E6FA81638B5ED", item: { count: 1, id: "create:fluid_valve" }, type: "item" }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A9E21151C59882E2"]
+			id: "3A936837C6506411"
+			rewards: [
+				{ id: "5C77076EAD0A0A5B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "AF9D98E66EC9A574", item: { count: 1, id: "create:copper_backtank" }, type: "item" }
+				{ id: "70890125A3A19EF0", item: { count: 1, id: "create:copper_diving_helmet" }, type: "item" }
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3A936837C6506411"]
+			id: "8A430AAB4457E09D"
+			rewards: [
+				{ id: "D5700610C33563F2", type: "xp", xp: 50 }
+				{ count: 4, id: "3AE935B3AF49F56D", item: { count: 1, id: "create:sand_paper" }, type: "item" }
+			]
+			tasks: [
+				{ id: "BC909911BCCF1115", item: { count: 1, id: "create:rose_quartz" }, type: "item", count: 8L }
+				{ id: "6EDF2FDAF077A49C", item: { count: 1, id: "create:polished_rose_quartz" }, type: "item", count: 4L }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,10 @@
+[wave_gate]
+	#Usa WaterMedia (ya incluido) en vez de descargar FFmpeg: así no sale la pantalla de instalación al arrancar
+	media_engine = "USE_VLC"
+	ffmpeg_enabled = false
+
+[general]
+	#Disables the warning screen shown when Iris is installed without Iris Bonk
+	iris_warn_screen_off = true
+	#Disables the warning screen shown when Veil is installed without Veil Bonk
+	veil_warn_screen_off = true

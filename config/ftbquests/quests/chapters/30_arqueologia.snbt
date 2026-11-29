@@ -5,7 +5,7 @@
 	group: "57D60AC80CCDA179"
 	icon: { count: 1, id: "betterarcheology:iron_brush" }
 	id: "942F41F54C675213"
-	order_index: 26
+	order_index: 28
 	quest_links: [ ]
 	quests: [
 		{

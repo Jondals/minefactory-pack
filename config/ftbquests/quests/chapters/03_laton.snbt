@@ -5,11 +5,11 @@
 	group: "A28261F73C539940"
 	icon: { count: 1, id: "create:brass_ingot" }
 	id: "E75C9B4C9411B95E"
-	order_index: 7
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["F0B5591F85213967"]
+			dependencies: ["8A430AAB4457E09D"]
 			id: "A4CB901E2445C8A2"
 			rewards: [
 				{ id: "9AA6164B75AC6FA3", type: "xp", xp: 20 }

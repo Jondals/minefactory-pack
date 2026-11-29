@@ -5,7 +5,7 @@
 	group: "57D60AC80CCDA179"
 	icon: { count: 1, id: "twilightforest:lich_trophy" }
 	id: "C481B6ECB242EE93"
-	order_index: 20
+	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{

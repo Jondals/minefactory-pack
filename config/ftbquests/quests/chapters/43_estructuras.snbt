@@ -1,0 +1,325 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "43_estructuras"
+	group: "57D60AC80CCDA179"
+	icon: { count: 1, id: "minecraft:compass" }
+	id: "2BD861964F8C842D"
+	order_index: 35
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: []
+			id: "F4C666A1CC42F7EA"
+			rewards: [
+				{ id: "884F9B416199C9C0", type: "xp", xp: 10 }
+			]
+			tasks: [
+				{ id: "0A56F28E05BAAC37", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "4BDD324D743894FF"
+			rewards: [
+				{ id: "01848C21EF4AD6FA", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "461D3C2FBB69CF13", structure: "towns_and_towers:exclusives/village_tudor", type: "structure" }
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "C41B9913C8E6DA17"
+			rewards: [
+				{ id: "0B27A2A12FAC8464", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "66238B393E94871B", structure: "towns_and_towers:exclusives/village_mediterranean", type: "structure" }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "BB800DD89379FEA3"
+			rewards: [
+				{ id: "40BC1EA0ECB02E20", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "1786609E89F4931B", structure: "towns_and_towers:exclusives/village_iberian", type: "structure" }
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "4A336384D3200E74"
+			rewards: [
+				{ id: "7DAB444F67626F26", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "F2F808A925BFD5A5", structure: "natures_spirit:village_wisteria", type: "structure" }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "C37B29C42291F05E"
+			rewards: [
+				{ id: "8F5B6530BBA3C086", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "DF2E309D29D58523", structure: "ribbits:ribbit_village", type: "structure" }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "1F8AD8B1A9E9FB40"
+			rewards: [
+				{ id: "0F93A9A09F4FC383", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "E42F440B1DC39888", structure: "structory:old_manor", type: "structure" }
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "ADB710DFD4CBE34B"
+			rewards: [
+				{ id: "F8887500DBCED3E3", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "2BBA589203724B22", structure: "structory:graveyard", type: "structure" }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "BB8EE9EAD8B7FF0A"
+			rewards: [
+				{ id: "CE0C983D9F691E34", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "F8F34B985B0C94EE", structure: "nova_structures:lone_citadel", type: "structure" }
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "975770E24D2648AE"
+			rewards: [
+				{ id: "6D15DE253BA0CFF7", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "ADBB5D77EBAC9F99", structure: "nova_structures:illager_manor", type: "structure" }
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "BAAF02911D403807"
+			rewards: [
+				{ id: "65421C73DAA39DDA", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "8591E8C87BE917F8", structure: "friendsandfoes:citadel", type: "structure" }
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "86727253089D7BE8"
+			rewards: [
+				{ id: "305B10675716ACF6", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "463FE7AA788D1E2D", structure: "mvs:floating_islands", type: "structure" }
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "E15645FC2CA3C355"
+			rewards: [
+				{ id: "710B716983609DFF", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "8541A321ACE08629", structure: "mvs:castle_ruins", type: "structure" }
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "632F3F6BF8F849E9"
+			rewards: [
+				{ id: "80AFB2187212D7CF", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "594EE55A5FCDA73C", structure: "mvs:windmill", type: "structure" }
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "95AF1BB3145A232C"
+			rewards: [
+				{ id: "A421420602AF2264", type: "xp", xp: 120 }
+			]
+			tasks: [
+				{ id: "E679CEE0D838A0E5", structure: "betterdungeons:skeleton_dungeon", type: "structure" }
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "BEF4BC5345049B44"
+			rewards: [
+				{ id: "0486334F1F4BF7B9", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "8ABBE002AD1198AC", structure: "bettermineshafts:mineshaft_dripstone", type: "structure" }
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "EBA8EF23CC4B79B8"
+			rewards: [
+				{ id: "C9D260633437A7F1", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "176C212275EF1725", structure: "betterdeserttemples:desert_temple", type: "structure" }
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "45BA0F5A5E7CB596"
+			rewards: [
+				{ id: "643574D0E0201455", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7925A139C3127324", structure: "betterjungletemples:jungle_temple", type: "structure" }
+			]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "0EA9855EB90F7347"
+			rewards: [
+				{ id: "E12656C24A53393B", type: "xp", xp: 200 }
+			]
+			tasks: [
+				{ id: "ADF4674BEB0EAB04", structure: "betteroceanmonuments:ocean_monument", type: "structure" }
+			]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "6289F10F394E4E66"
+			rewards: [
+				{ id: "16EA57F3982B5078", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "D567A3C881DD73C8", structure: "betterwitchhuts:witch_hut", type: "structure" }
+			]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "3E1EF0F0620EFA1F"
+			rewards: [
+				{ id: "FCB1036781C5E34D", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "F98D4A17FC63793B", structure: "meadow:chalet", type: "structure" }
+			]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "D912254FE42DA217"
+			rewards: [
+				{ id: "7ED4634C988CCA9E", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "8EDC20C48B7296D4", structure: "beautify:botanist_house_plains", type: "structure" }
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "9C7C14B885E24698"
+			rewards: [
+				{ id: "5568B10AE05FBA72", type: "xp", xp: 120 }
+			]
+			tasks: [
+				{ id: "22BF3223087E4F59", structure: "galosphere:pink_salt_shrine", type: "structure" }
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "21AF8FF15C7CCC15"
+			rewards: [
+				{ id: "AB9E33139AD0F527", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "639FBCBA05B05B7A", structure: "friendsandfoes:iceologer_cabin", type: "structure" }
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "0F927586157D83CD"
+			rewards: [
+				{ id: "5AAD0883DADC1C6C", type: "xp", xp: 200 }
+			]
+			tasks: [
+				{ id: "88233A3E02A7D742", structure: "eternal_starlight:golem_forge", type: "structure" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["F4C666A1CC42F7EA"]
+			id: "2F96C2A770DC7515"
+			rewards: [
+				{ id: "1EC86CAE45FF9685", type: "xp", xp: 150 }
+				{ count: 4, id: "C1B2B0F281E818AB", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ id: "FCCC7014B8DA2F47", structure: "twilightforest:lich_tower", type: "structure" }
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+	]
+}

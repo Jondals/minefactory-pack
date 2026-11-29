@@ -1,0 +1,189 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "40_nether_fondo"
+	group: "57D60AC80CCDA179"
+	icon: { count: 1, id: "minecraft:netherite_ingot" }
+	id: "C9188E22DE8A1E05"
+	order_index: 32
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["29240E334E1428ED"]
+			id: "2E65F6403A038A28"
+			rewards: [
+				{ id: "3A8493A1C4BD4341", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ entity: "minecraft:blaze", id: "DAE637B94B9EEC74", type: "kill", value: 10L }
+				{ id: "58D7D04D58833238", item: { count: 1, id: "minecraft:blaze_rod" }, type: "item", count: 16L }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "44961A60F7CF3ECB"
+			rewards: [
+				{ id: "3798829C29258856", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ entity: "minecraft:ghast", id: "C389C2BB9C22088B", type: "kill", value: 3L }
+				{ id: "F2398D4688744DF7", item: { count: 1, id: "minecraft:ghast_tear" }, type: "item", count: 2L }
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "77A9085B1DB3C8D8"
+			rewards: [
+				{ id: "77744A767B5C8671", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "07063C92A78F2F76", item: { count: 1, id: "minecraft:magma_cream" }, type: "item", count: 4L }
+				{ id: "1142EFE6A836F1C6", item: { count: 1, id: "minecraft:blaze_powder" }, type: "item", count: 8L }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "7C22C62D0C04B53E"
+			rewards: [
+				{ id: "F539AC9C37B9CFD5", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ entity: "minecraft:wither_skeleton", id: "FBAED4581DB33CFE", type: "kill", value: 10L }
+				{ id: "765D30478A4AB8F3", item: { count: 1, id: "minecraft:wither_skeleton_skull" }, type: "item", count: 3L }
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "C3092BF31196CA74"
+			rewards: [
+				{ id: "F2A94801ED384735", type: "xp", xp: 120 }
+			]
+			tasks: [
+				{ id: "DBB5DD14B1B9AECA", item: { count: 1, id: "minecraft:ancient_debris" }, type: "item", count: 4L }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "9934893AB760C632"
+			rewards: [
+				{ id: "0740DD9B9D9D89F6", type: "xp", xp: 200 }
+			]
+			tasks: [
+				{ id: "DD75FA67A8AB4B96", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item", count: 2L }
+				{ id: "C62A21C045910DAE", item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }, type: "item" }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "89850F2DCE1777B4"
+			rewards: [
+				{ id: "6CE13EC6E2B59B5E", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "847EC45BB1CFC2A3", item: { count: 1, id: "minecraft:respawn_anchor" }, type: "item" }
+				{ id: "F0E350FD58722F0E", item: { count: 1, id: "minecraft:crying_obsidian" }, type: "item", count: 6L }
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "570DFD7F7EB0B585"
+			rewards: [
+				{ id: "D2933D63E926E11E", type: "xp", xp: 120 }
+			]
+			tasks: [
+				{ entity: "minecraft:piglin_brute", id: "FA50EF1B7B73BDD1", type: "kill", value: 1L }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "9E62898192EA529D"
+			rewards: [
+				{ id: "4505A59E9D7F5F3E", type: "xp", xp: 120 }
+			]
+			tasks: [
+				{ id: "006EB50C2B9DDE92", structure: "betterfortresses:fortress", type: "structure" }
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "DC042BDE98F7DE56"
+			rewards: [
+				{ id: "33C0C1B8C86B9E37", type: "xp", xp: 200 }
+			]
+			tasks: [
+				{ id: "5B85EB8D796DECF8", structure: "incendium:sanctum", type: "structure" }
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "112E1B72BEA00AD6"
+			rewards: [
+				{ id: "D19DC58FFB458CBE", type: "xp", xp: 120 }
+			]
+			tasks: [
+				{ id: "30CEEF8119BEB441", structure: "incendium:piglin_village", type: "structure" }
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "933F9576E25931D6"
+			rewards: [
+				{ id: "A164B1A3125476C0", type: "xp", xp: 120 }
+			]
+			tasks: [
+				{ id: "98F9527D43254AC2", structure: "nova_structures:nether_keep", type: "structure" }
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "A2DEAEA95FF270FC"
+			rewards: [
+				{ id: "ABD7675AB91AB27B", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "42B98E8BD08128F4", structure: "incendium:nether_reactor", type: "structure" }
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2E65F6403A038A28"]
+			id: "A7A5BA6685790D6C"
+			rewards: [
+				{ id: "257CB37F390C9933", type: "xp", xp: 150 }
+				{ count: 1, id: "1774FF63F0090CE0", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
+			]
+			tasks: [
+				{ biome: "incendium:volcanic_deltas", id: "F6E9C1B43990A570", type: "biome" }
+				{ biome: "incendium:weeping_valley", id: "615007C9AAA413B6", type: "biome" }
+				{ biome: "incendium:inverted_forest", id: "E5F33B0225DF50D4", type: "biome" }
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+	]
+}

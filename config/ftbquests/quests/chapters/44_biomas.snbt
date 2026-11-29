@@ -1,0 +1,414 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "44_biomas"
+	group: "B7062B72B144FAF5"
+	icon: { count: 1, id: "naturescompass:naturescompass" }
+	id: "76AEB135AE1509DF"
+	order_index: 46
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: []
+			id: "C6CBDA2FE7EC9368"
+			rewards: [
+				{ id: "E167C7E4F7AC41BD", type: "xp", xp: 10 }
+			]
+			tasks: [
+				{ id: "1BA47CFBAA625F89", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "2FBC845A6AC5F984"
+			rewards: [
+				{ id: "8EB91ABCE1034B6C", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "terralith:sakura_valley", id: "39CEB8AACA29E667", type: "biome" }
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "1310A6B8532F849F"
+			rewards: [
+				{ id: "BE40D977E11C0D21", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "terralith:yosemite_cliffs", id: "94CBB7EB150954DC", type: "biome" }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "07DB36C33BE3273A"
+			rewards: [
+				{ id: "BD2C5483F7D25450", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "terralith:yellowstone", id: "B35C8E2D7880C515", type: "biome" }
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "0BFFDD5255937B24"
+			rewards: [
+				{ id: "6AF321F7A1E69DED", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "terralith:bryce_canyon", id: "A4AEC535FB8EB25F", type: "biome" }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "B1998C101C42C5F9"
+			rewards: [
+				{ id: "A73DA19AC5129BA2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "terralith:volcanic_crater", id: "FE433D552BCFD141", type: "biome" }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "581368AFCB064033"
+			rewards: [
+				{ id: "393E30EC2C1999EB", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ biome: "terralith:skylands_spring", id: "7152248FBFB44F22", type: "biome" }
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "0A7EBD2FB42C25B5"
+			rewards: [
+				{ id: "8137AFF80420073D", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "terralith:alpha_islands", id: "160B1706AEB1E6D1", type: "biome" }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "E6518EF1EBCD35E2"
+			rewards: [
+				{ id: "65403D45A7356113", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "terralith:cloud_forest", id: "D6B133EF1B6DEFEB", type: "biome" }
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "2F45AD801DF68585"
+			rewards: [
+				{ id: "5489A0B8ECCC0D0B", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "terralith:desert_oasis", id: "0D18C623F46BB9EE", type: "biome" }
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "D38C24A945CDBF8D"
+			rewards: [
+				{ id: "9549C536CA9DA46D", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "terralith:glacial_chasm", id: "63B6F503CBA7E83E", type: "biome" }
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "3F337D8A4F8094B3"
+			rewards: [
+				{ id: "9AF5DC75164CA611", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "biomesoplenty:auroral_garden", id: "E8CAF2E5E1E9507E", type: "biome" }
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "D7B2477A652833D1"
+			rewards: [
+				{ id: "D7AE5F66840F9EEB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "biomesoplenty:origin_valley", id: "B05D03F368FAF4D7", type: "biome" }
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "09AF0B3E310E6CE0"
+			rewards: [
+				{ id: "D3A36DB2EE2C8D56", type: "xp", xp: 120 }
+			]
+			tasks: [
+				{ biome: "biomesoplenty:crystalline_chasm", id: "72EDC4B6FC68CB57", type: "biome" }
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "5925A371412B94A1"
+			rewards: [
+				{ id: "4C41B4811EAA00AC", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "biomesoplenty:hot_springs", id: "8DB95E6A7E8433C5", type: "biome" }
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "412F937B515FE0D0"
+			rewards: [
+				{ id: "AEAC7AEC6EA93108", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "biomesoplenty:ominous_woods", id: "10EFE098437C65E4", type: "biome" }
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "49FD1F104EA96F6B"
+			rewards: [
+				{ id: "DCADED45CFAEB392", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "biomesoplenty:redwood_forest", id: "B655EE383377E1AA", type: "biome" }
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "B032A5133C67F4A9"
+			rewards: [
+				{ id: "C32A11F5CD3730F3", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:magnolia_woodland", id: "F9DC3956A9E50895", type: "biome" }
+			]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "32E9FAB47BC66506"
+			rewards: [
+				{ id: "67DDD6E99F5BC67D", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:glistering_meadow", id: "65A878C4B8898B01", type: "biome" }
+			]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "B838D4E3D503144C"
+			rewards: [
+				{ id: "2C02CF6DFD55F884", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:bioshroom_caves", id: "A3132B0597D88E53", type: "biome" }
+			]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "375CC8F82AC69323"
+			rewards: [
+				{ id: "B1027256C4746372", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:wisteria_grove", id: "63C61F328514EFBB", type: "biome" }
+			]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "FA9722EF65AF884D"
+			rewards: [
+				{ id: "FF94349C953F0C84", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:baobab_savanna", id: "C4350477CABEA5DD", type: "biome" }
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "B4793A95D5F2334C"
+			rewards: [
+				{ id: "859957874F831C15", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "natures_spirit:cypress_fields", id: "9ED894AA02FE0BE6", type: "biome" }
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "CA40A7A2F597CBB0"
+			rewards: [
+				{ id: "3065892D647C068E", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "natures_spirit:heather_fields", id: "16C4CD44B00766A6", type: "biome" }
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "417DCA1886972F28"
+			rewards: [
+				{ id: "615B6F381251AA90", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "natures_spirit:tropical_basin", id: "AFE80138B755A72E", type: "biome" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "6DF5BABFCDDA6A6A"
+			rewards: [
+				{ id: "45EAAC53795A12A7", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "twilightforest:enchanted_forest", id: "F09E7B78D078E63D", type: "biome" }
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "A374B6709E0E2FDB"
+			rewards: [
+				{ id: "023F5B59310CE5AF", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "twilightforest:firefly_forest", id: "314A3E6E826A13D6", type: "biome" }
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "528946E63DBD3C55"
+			rewards: [
+				{ id: "7DD4DFC2A86753D2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "eternal_starlight:scarlet_forest", id: "8D5B2EB013CDFA49", type: "biome" }
+			]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "F002A73234294AC0"
+			rewards: [
+				{ id: "A8ED5026EC7EE590", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "eternal_starlight:solaris_isles", id: "B270F7FF9003B922", type: "biome" }
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "684C743CEE6BC42F"
+			rewards: [
+				{ id: "FD32CF165471D59D", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ biome: "galosphere:crystal_canyons", id: "E841BF114A14E7F5", type: "biome" }
+			]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "91AD414227522544"
+			rewards: [
+				{ id: "FD128A3E299C4159", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ biome: "deeperdarker:echoing_forest", id: "5029F4582E6054DA", type: "biome" }
+			]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "4B0936E371DBAF86"
+			rewards: [
+				{ id: "AB5CBB7C7035E544", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ biome: "aether:skyroot_meadow", id: "D1311BC062275BCD", type: "biome" }
+			]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["C6CBDA2FE7EC9368"]
+			id: "154A379E86CB0291"
+			rewards: [
+				{ id: "637A30B3E5F0EE7B", type: "xp", xp: 400 }
+				{ count: 1, id: "41B0CD47F8E59EB0", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
+				{ count: 8, id: "0D76B38A86C22FC4", item: { count: 1, id: "waystones:warp_scroll" }, type: "item" }
+			]
+			tasks: [
+				{ biome: "terralith:moonlight_valley", id: "9911BBD58851A907", type: "biome" }
+				{ biome: "biomesoplenty:mystic_grove", id: "4A8D1795ED44601E", type: "biome" }
+				{ biome: "regions_unexplored:prismachasm", id: "1835D5FA61467B20", type: "biome" }
+				{ biome: "natures_spirit:sugi_forest", id: "512EFB36FB3F602B", type: "biome" }
+				{ biome: "twilightforest:dark_forest_center", id: "60B606EFC9127933", type: "biome" }
+			]
+			x: 4.5d
+			y: 7.5d
+		}
+	]
+}

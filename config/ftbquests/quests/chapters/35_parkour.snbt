@@ -5,7 +5,7 @@
 	group: "B7062B72B144FAF5"
 	icon: { count: 1, id: "parcool:parcool_guide" }
 	id: "D3418585293EB860"
-	order_index: 35
+	order_index: 44
 	quest_links: [ ]
 	quests: [
 		{

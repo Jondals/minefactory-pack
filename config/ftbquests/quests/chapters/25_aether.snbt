@@ -5,7 +5,7 @@
 	group: "57D60AC80CCDA179"
 	icon: { count: 1, id: "aether:gold_dungeon_key" }
 	id: "57EA1417A2C92F3D"
-	order_index: 21
+	order_index: 23
 	quest_links: [ ]
 	quests: [
 		{

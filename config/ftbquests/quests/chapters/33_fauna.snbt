@@ -5,7 +5,7 @@
 	group: "B7062B72B144FAF5"
 	icon: { count: 1, id: "longwings:catching_net" }
 	id: "B666FC242C692053"
-	order_index: 33
+	order_index: 42
 	quest_links: [ ]
 	quests: [
 		{

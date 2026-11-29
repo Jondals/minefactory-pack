@@ -5,7 +5,7 @@
 	group: "57D60AC80CCDA179"
 	icon: { count: 1, id: "eternal_starlight:starlight_flower" }
 	id: "60A45E7BB6918461"
-	order_index: 23
+	order_index: 25
 	quest_links: [ ]
 	quests: [
 		{

@@ -1,0 +1,133 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "39_trenes_fondo"
+	group: "57D60AC80CCDA179"
+	icon: { count: 1, id: "railways:semaphore" }
+	id: "38F8EBFFF3FFE9D7"
+	order_index: 31
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["D3B07DCC01CD49D1"]
+			id: "A9898C2FDF34E6F3"
+			rewards: [
+				{ id: "755AB9FDE988478F", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "1200874D49A44B11", item: { count: 1, id: "create:track_signal" }, type: "item", count: 4L }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A9898C2FDF34E6F3"]
+			id: "22563CC282AE5E94"
+			rewards: [
+				{ id: "5AF7A27CEF502859", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "47DFFA0506958884", item: { count: 1, id: "railways:semaphore" }, type: "item", count: 2L }
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A9898C2FDF34E6F3"]
+			id: "E93BB48200562CB3"
+			rewards: [
+				{ id: "B3D27120F45EA19A", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "C2DD019BF07BC3D9", item: { count: 1, id: "create:track_observer" }, type: "item" }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A9898C2FDF34E6F3"]
+			id: "582FA6BB6D6AD17B"
+			rewards: [
+				{ id: "0E56088AE47079E9", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "4B810D37DC687CAE", item: { count: 1, id: "railways:track_switch_andesite" }, type: "item", count: 2L }
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A9898C2FDF34E6F3"]
+			id: "E567835AECD168D3"
+			rewards: [
+				{ id: "B32826DFD841CCA2", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "C2523E5D6602A375", item: { count: 1, id: "railways:track_coupler" }, type: "item" }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A9898C2FDF34E6F3"]
+			id: "066B8CB84B6A6773"
+			rewards: [
+				{ id: "B6B23A3288C8CD89", type: "xp", xp: 30 }
+			]
+			tasks: [
+				{ id: "7CCC72BCE4F4BF5E", item: { count: 1, id: "create:train_door" }, type: "item", count: 2L }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A9898C2FDF34E6F3"]
+			id: "3C71022FD4054FEB"
+			rewards: [
+				{ id: "A6E313453B537F4D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "4914CAADBB1E76EC", item: { count: 1, id: "railways:smokestack_diesel" }, type: "item" }
+				{ id: "17C856D7174936C2", item: { count: 1, id: "railways:black_locometal_boiler" }, type: "item", count: 4L }
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["A9898C2FDF34E6F3"]
+			id: "6A0CE185154BE774"
+			rewards: [
+				{ id: "5C859961003F12A1", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "5C94329C4097CC99", item: { count: 1, id: "railways:portable_fuel_interface" }, type: "item" }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["A9898C2FDF34E6F3"]
+			id: "1C03CF0FD4A0F375"
+			rewards: [
+				{ id: "5632D71DBB749736", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "F08E66352C574E0B", item: { count: 1, id: "railways:handcar" }, type: "item" }
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["A9898C2FDF34E6F3"]
+			id: "8137568D826A5E6E"
+			rewards: [
+				{ id: "C27DF8BE84303291", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "633039211E4B7BBB", type: "checkmark" }
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+	]
+}

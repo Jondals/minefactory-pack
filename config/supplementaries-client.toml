@@ -1,0 +1,3 @@
+#Ajuste de MineFactory: sin el engranaje de Supplementaries en el menú principal (descuadraba el diseño)
+[general]
+	configs_button = false

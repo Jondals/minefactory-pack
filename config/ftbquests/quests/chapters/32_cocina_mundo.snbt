@@ -5,7 +5,7 @@
 	group: "B7062B72B144FAF5"
 	icon: { count: 1, id: "meadow:cheese_wheel" }
 	id: "560CA896AE82A8B5"
-	order_index: 32
+	order_index: 41
 	quest_links: [ ]
 	quests: [
 		{

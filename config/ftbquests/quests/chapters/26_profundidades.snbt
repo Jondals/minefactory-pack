@@ -5,7 +5,7 @@
 	group: "57D60AC80CCDA179"
 	icon: { count: 1, id: "deeperdarker:heart_of_the_deep" }
 	id: "8FAC2362315CBA7C"
-	order_index: 22
+	order_index: 24
 	quest_links: [ ]
 	quests: [
 		{

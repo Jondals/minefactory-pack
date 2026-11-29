@@ -5,7 +5,7 @@
 	group: "57D60AC80CCDA179"
 	icon: { count: 1, id: "create_connected:kinetic_battery" }
 	id: "C98C6060509554CA"
-	order_index: 24
+	order_index: 26
 	quest_links: [ ]
 	quests: [
 		{

@@ -5,7 +5,7 @@
 	group: "B7062B72B144FAF5"
 	icon: { count: 1, id: "immersive_melodies:lute" }
 	id: "8B99D36051D9B8A3"
-	order_index: 30
+	order_index: 39
 	quest_links: [ ]
 	quests: [
 		{

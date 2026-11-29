@@ -1,58 +1,225 @@
 {
+	chapter.0019855D0C52621F.chapter_subtitle: [
+		"Tres dimensiones nuevas y los trofeos que abren el espacio"
+	]
 	chapter.0019855D0C52621F.title: "5 · Aventura"
+	chapter.07E7845D6B769E4E.chapter_subtitle: [
+		"Shulkers, islas exteriores y castillos en el vacío"
+	]
+	chapter.07E7845D6B769E4E.title: "🌌 El End a fondo"
+	chapter.0E0B2928635D78DB.chapter_subtitle: [
+		"Armaduras con poderes y tótems raros"
+	]
 	chapter.0E0B2928635D78DB.title: "⚔ Armaduras y combate"
+	chapter.10362AC28DF04717.chapter_subtitle: [
+		"Cañones de Create"
+	]
 	chapter.10362AC28DF04717.title: "Artillería"
+	chapter.1A6106F66F57C683.chapter_subtitle: [
+		"Barcos de vela y coches"
+	]
 	chapter.1A6106F66F57C683.title: "Barcos y coches"
+	chapter.2123919960CBF829.chapter_subtitle: [
+		"Pinta cuadros y cuelga vuestras fotos"
+	]
 	chapter.2123919960CBF829.title: "🎨 Arte"
+	chapter.29203031B5AB9A42.chapter_subtitle: [
+		"De la mesa de la NASA hasta Glacio"
+	]
 	chapter.29203031B5AB9A42.title: "8 · Espacio"
+	chapter.2BD861964F8C842D.chapter_subtitle: [
+		"Aldeas, castillos, templos y mazmorras por todo el mundo"
+	]
+	chapter.2BD861964F8C842D.title: "🏰 Lugares del mundo"
+	chapter.2EC4EE58BB285AC5.chapter_subtitle: [
+		"Trenes, paquetes e hipertubos"
+	]
 	chapter.2EC4EE58BB285AC5.title: "4 · Logística y trenes"
+	chapter.2FAB48D5137802EA.chapter_subtitle: [
+		"Construye tus propios dirigibles con física"
+	]
 	chapter.2FAB48D5137802EA.title: "Create Aeronautics"
+	chapter.38F8EBFFF3FFE9D7.chapter_subtitle: [
+		"Señales, desvíos, repostaje y locomotoras de verdad"
+	]
+	chapter.38F8EBFFF3FFE9D7.title: "🚂 Trenes a fondo"
+	chapter.45DF6326436E4CB5.chapter_subtitle: [
+		"Perros con talentos"
+	]
 	chapter.45DF6326436E4CB5.title: "Mascotas"
+	chapter.47A3D894F3297838.chapter_subtitle: [
+		"Varitas, esquemas y otras herramientas que ahorran horas"
+	]
 	chapter.47A3D894F3297838.title: "🧰 Herramientas útiles"
+	chapter.4E61334EC599EB4A.chapter_subtitle: [
+		"Acero, petróleo, plástico y motores"
+	]
 	chapter.4E61334EC599EB4A.title: "🏭 Create: TFMG"
+	chapter.4E845D179402128A.chapter_subtitle: [
+		"Fogón, pasteles y chocolate"
+	]
 	chapter.4E845D179402128A.title: "Cocina"
+	chapter.560CA896AE82A8B5.chapter_subtitle: [
+		"Quesos, cócteles y cocina de otras dimensiones"
+	]
 	chapter.560CA896AE82A8B5.title: "🍲 Cocina del mundo"
+	chapter.57EA1417A2C92F3D.chapter_subtitle: [
+		"Mazmorras del cielo, moas y gravitita"
+	]
 	chapter.57EA1417A2C92F3D.title: "☁ El Aether a fondo"
+	chapter.5EFF1B48591278A6.chapter_subtitle: [
+		"Los biomas más bonitos del mundo"
+	]
 	chapter.5EFF1B48591278A6.title: "Exploración"
+	chapter.60A45E7BB6918461.chapter_subtitle: [
+		"Meteoritos, gólems y la Monstruosidad Lunar"
+	]
 	chapter.60A45E7BB6918461.title: "✦ Eternal Starlight"
+	chapter.730AB598DC8E43DA.chapter_subtitle: [
+		"Que nada se pierda: cofres, redes y almacenes"
+	]
 	chapter.730AB598DC8E43DA.title: "📦 Almacenamiento"
+	chapter.751914223925B696.chapter_subtitle: [
+		"Estaciones, vino, té y cocina automática"
+	]
 	chapter.751914223925B696.title: "🌾 Granja y bebidas"
+	chapter.76AEB135AE1509DF.chapter_subtitle: [
+		"Más de treinta biomas para visitar juntos"
+	]
+	chapter.76AEB135AE1509DF.title: "🌍 Viajeros"
+	chapter.8B99D36051D9B8A3.chapter_subtitle: [
+		"Instrumentos, discos y conciertos a dúo"
+	]
 	chapter.8B99D36051D9B8A3.title: "🎵 Música"
+	chapter.8FAC2362315CBA7C.chapter_subtitle: [
+		"Cristales, el Warden y el Otro Lado"
+	]
 	chapter.8FAC2362315CBA7C.title: "🕳 Las profundidades"
+	chapter.92832834D88CBC40.chapter_subtitle: [
+		"Aviones, dirigibles y motores"
+	]
 	chapter.92832834D88CBC40.title: "Aviación"
+	chapter.942F41F54C675213.chapter_subtitle: [
+		"Pinceles, fósiles y artefactos"
+	]
 	chapter.942F41F54C675213.title: "🏺 Arqueología"
+	chapter.9490C19F6D907326.chapter_subtitle: [
+		"Cámaras, carretes y álbumes"
+	]
 	chapter.9490C19F6D907326.title: "Fotografía"
+	chapter.94EAE30D8181C32E.chapter_subtitle: [
+		"Electricidad, petróleo y energía nuclear"
+	]
 	chapter.94EAE30D8181C32E.title: "6 · Electricidad"
+	chapter.94F6B9A0C6DF5C25.chapter_subtitle: [
+		"Muebles, tejados, luces y caprichos"
+	]
 	chapter.94F6B9A0C6DF5C25.title: "🏡 Decoración"
+	chapter.A10A2D63383958CF.chapter_subtitle: [
+		"Bases con aire, rovers y vida en otros planetas"
+	]
+	chapter.A10A2D63383958CF.title: "🚀 Ad Astra a fondo"
+	chapter.A53478F7F541DC0A.chapter_subtitle: [
+		"Los primeros minutos: mesa, cama, mochila y teletransporte"
+	]
 	chapter.A53478F7F541DC0A.title: "1 · Llegada"
+	chapter.B25BECAD979B9418.chapter_subtitle: [
+		"Hierro, diamantes, encantamientos y pociones"
+	]
+	chapter.B25BECAD979B9418.title: "1½ · Supervivencia"
+	chapter.B666FC242C692053.chapter_subtitle: [
+		"Mariposas, hámsters, ranas y tiburones"
+	]
 	chapter.B666FC242C692053.title: "🦋 Fauna"
+	chapter.B706EEEAA1C12197.chapter_subtitle: [
+		"Encantar a la carta y experiencia líquida"
+	]
 	chapter.B706EEEAA1C12197.title: "✨ Encantamientos"
+	chapter.BFFA2461B1D38759.chapter_subtitle: [
+		"Artefactos y trofeos para presumir"
+	]
 	chapter.BFFA2461B1D38759.title: "🏆 Coleccionista"
+	chapter.C451ED305868419C.chapter_subtitle: [
+		"Empieza aquí: cómo se usa el libro y cómo jugar en pareja"
+	]
 	chapter.C451ED305868419C.title: "📖 Cómo usar este libro"
+	chapter.C481B6ECB242EE93.chapter_subtitle: [
+		"Los ocho jefes y los árboles mágicos"
+	]
 	chapter.C481B6ECB242EE93.title: "🌲 Bosque Crepuscular a fondo"
+	chapter.C9188E22DE8A1E05.chapter_subtitle: [
+		"Netherita, fortalezas y los biomas de Incendium"
+	]
+	chapter.C9188E22DE8A1E05.title: "🔥 El Nether a fondo"
+	chapter.C98C6060509554CA.chapter_subtitle: [
+		"Baterías, drones, escaleras mecánicas y más"
+	]
 	chapter.C98C6060509554CA.title: "⚙ Create: más piezas"
+	chapter.D3418585293EB860.chapter_subtitle: [
+		"Escalar, tirolinas y ganchos"
+	]
 	chapter.D3418585293EB860.title: "🧗 Parkour y viaje"
+	chapter.D6FB825D8CAFC293.chapter_subtitle: [
+		"Tuberías, bombas, depósitos y cuarzo rosa"
+	]
+	chapter.D6FB825D8CAFC293.title: "2½ · Create: Cobre y fluidos"
+	chapter.E55FFB9334029483.chapter_subtitle: [
+		"Rotación, estrés y vuestras primeras máquinas"
+	]
 	chapter.E55FFB9334029483.title: "2 · Create: Andesita"
+	chapter.E75C9B4C9411B95E.chapter_subtitle: [
+		"Máquinas avanzadas y la clave de la historia: el mecanismo de precisión"
+	]
 	chapter.E75C9B4C9411B95E.title: "3 · Create: Latón"
+	chapter.EEFF0FC9177AB303.chapter_subtitle: [
+		"Wither, ojos del End y el dragón"
+	]
 	chapter.EEFF0FC9177AB303.title: "7 · Nether y End"
+	chapter.F153B5FAD591BF4B.chapter_subtitle: [
+		"Norias, ascensores, molinos y vagonetas con máquinas"
+	]
+	chapter.F153B5FAD591BF4B.title: "🏗 Máquinas que se mueven"
+	chapter.FA0C483F95B549F9.chapter_subtitle: [
+		"Vetas infinitas y tamices"
+	]
 	chapter.FA0C483F95B549F9.title: "Minería industrial"
+	chapter.FE8B3D06C0D05F68.chapter_subtitle: [
+		"Enlaces, mandos, pantallas y fábricas que se gestionan solas"
+	]
+	chapter.FE8B3D06C0D05F68.title: "📡 Control y automatización"
 	chapter_group.57D60AC80CCDA179.title: "Secundarias: tecnología y aventura"
 	chapter_group.7928779FF95E2C29.title: "Guías: cómo funciona cada mod"
 	chapter_group.A28261F73C539940.title: "Principal: de la fábrica a las estrellas"
 	chapter_group.B7062B72B144FAF5.title: "Opcionales: vida, decoración y colección"
 	file.0000000000000001.title: "MineFactory: de la fábrica a las estrellas"
+	quest.015F1C3FC8E59EED.quest_desc: [
+		"Pollo rebozado y frito en la sartén. Rustic Delight también tiene patatas fritas y aros de cebolla."
+	]
 	quest.015F1C3FC8E59EED.title: "Pollo frito"
 	quest.03CDF63F4214D5AB.quest_desc: [
 		"Para moverte entre edificios."
 	]
 	quest.03CDF63F4214D5AB.title: "Cuadricóptero"
+	quest.043D45B52BF97E6E.quest_desc: [
+		"Más grande que la coca, con dos mástiles y bodega para cofres. Ideal para expediciones largas."
+	]
 	quest.043D45B52BF97E6E.title: "Bergantín"
 	quest.04A5AE0C26748800.quest_desc: [
 		"Mazmorra de plata: primero las valquirias, luego su reina."
 	]
 	quest.04A5AE0C26748800.title: "La Reina Valquiria"
+	quest.04F1D1C26D5BB108.quest_desc: [
+		"Coloca tus fotos reveladas en el álbum y escribe un título en cada página. El recuerdo del pack."
+	]
 	quest.04F1D1C26D5BB108.title: "Álbum"
+	quest.054D614D9C883566.quest_desc: [
+		"El fogón de Farmer's Delight cocina más rápido que un fuego y no se apaga. La sartén fríe huevos y carne en un momento."
+	]
 	quest.054D614D9C883566.title: "Fogón y sartén"
+	quest.066B8CB84B6A6773.quest_desc: [
+		"Se abren solas al parar en la estación."
+	]
+	quest.066B8CB84B6A6773.title: "Puertas de tren"
 	quest.067603D0D6906062.quest_desc: [
 		"Expanded Delight: exprimidor, barricas de queso, canela, espárragos y chile."
 	]
@@ -63,8 +230,15 @@
 	quest.073115F3C54BC56A.title: "Luna de sangre"
 	quest.079F447EF5399AF3.quest_desc: [
 		"Cobre + zinc calentados."
+		""
+		"El latón es el segundo gran material de Create. Con él llegan las máquinas que piensan: filtros, brazos, túneles inteligentes."
 	]
+	quest.079F447EF5399AF3.quest_subtitle: "Empieza la Create de verdad"
 	quest.079F447EF5399AF3.title: "¡Latón!"
+	quest.07DB36C33BE3273A.quest_desc: [
+		"Géiseres y piscinas de colores."
+	]
+	quest.07DB36C33BE3273A.title: "Yellowstone"
 	quest.07F286201565B831.quest_desc: [
 		"Piezas que le faltaban a Create: frenos, manivelas grandes y cajas de cambios de seis caras."
 	]
@@ -73,20 +247,53 @@
 		"Picas más rápido con la mano."
 	]
 	quest.0842B8D41540BBF5.title: "Garras de excavar"
+	quest.08890B44C86F5B9B.quest_desc: [
+		"La base del cañón: gira y apunta. Ponle un ensamblador de cañón y conéctala a rotación para moverla."
+	]
 	quest.08890B44C86F5B9B.title: "Montura"
+	quest.09AF0B3E310E6CE0.quest_desc: [
+		"Biomes O' Plenty en el Nether: paredes de cristal rosa."
+	]
+	quest.09AF0B3E310E6CE0.title: "Sima cristalina"
+	quest.0A7EBD2FB42C25B5.quest_desc: [
+		"El aspecto de Minecraft de hace muchos años."
+	]
+	quest.0A7EBD2FB42C25B5.title: "Islas alfa"
+	quest.0A8E9BEBB3F17B33.quest_desc: [
+		"El &esurtidor&r llena botellas, cubos y objetos que pasen por debajo en una cinta o depósito."
+		"El &edrenador&r hace lo contrario: vacía cubos y pociones en la red de tuberías."
+		"&6Truco:&r el surtidor con chocolate o miel hace dulces automáticamente."
+	]
+	quest.0A8E9BEBB3F17B33.title: "Surtidor y drenador"
 	quest.0AA68844882E1716.quest_desc: [
 		"Farmer's Delight: el cuchillo y la tabla abren casi toda la cocina del pack."
+		""
+		"El cuchillo corta cultivos en la tabla (salen más ingredientes) y consigue paja de la hierba."
+		"La paja sirve para lona, y la lona para muchísimas recetas de cocina y decoración."
 	]
 	quest.0AA68844882E1716.title: "Cocina básica"
+	quest.0AE4A2369AB5D68B.quest_desc: [
+		"Create 6: dile qué quieres fabricar y cuánto. El medidor pide los ingredientes a la red de paquetes y monta la receta solo."
+		"Es la pieza clave de una fábrica que se gestiona sola."
+	]
+	quest.0AE4A2369AB5D68B.quest_subtitle: "La fábrica que se gestiona sola"
+	quest.0AE4A2369AB5D68B.title: "Medidor de fábrica"
 	quest.0B0FCD599E7B5417.quest_desc: [
 		"Aquí se identifican los artefactos desconocidos que encuentres."
 	]
 	quest.0B0FCD599E7B5417.title: "Mesa de arqueología"
+	quest.0B7829DBC1E430D9.quest_desc: [
+		"Los proyectiles explosivos necesitan una espoleta: de impacto, de tiempo o de proximidad."
+	]
 	quest.0B7829DBC1E430D9.title: "Explosivos"
 	quest.0BCB1400BF3D67FD.quest_desc: [
 		"La pieza que piden casi todas las máquinas de TFMG."
 	]
 	quest.0BCB1400BF3D67FD.title: "Mecanismo de acero"
+	quest.0BFFDD5255937B24.quest_desc: [
+		"Agujas de roca naranja."
+	]
+	quest.0BFFDD5255937B24.title: "Cañón de Bryce"
 	quest.0CDBCF1EC9CA1F0D.quest_desc: [
 		"Mejoras que suben la velocidad máxima. Van en las ranuras de mejora del avión."
 	]
@@ -99,20 +306,39 @@
 		"El jefe final del Aether, en la mazmorra de oro. Llevad protección contra el fuego."
 	]
 	quest.0D62886ACDF85BAE.title: "El Espíritu del Sol"
+	quest.0D7FE859AC6CB26F.quest_desc: [
+		"El velocímetro y el medidor de estrés dan una señal de redstone según la velocidad o la carga de la red."
+	]
+	quest.0D7FE859AC6CB26F.title: "Medidores"
+	quest.0DCE4FA3BD8377C4.quest_desc: [
+		"Bombea agua y congélala en combustible criogénico."
+	]
+	quest.0DCE4FA3BD8377C4.title: "Agua en otros mundos"
 	quest.0E061A12D5005A74.quest_desc: [
 		"La gravitita encantada flota hacia arriba. Su pico levanta bloques."
 	]
 	quest.0E061A12D5005A74.title: "Gravitita"
+	quest.0EA9855EB90F7347.quest_desc: [
+		"YUNG's: guardianes, esponjas y oro bajo el mar."
+	]
+	quest.0EA9855EB90F7347.title: "Monumento oceánico"
 	quest.0F3C81BC72505E50.quest_desc: [
 		"El Aether tiene ranuras de accesorios en el inventario: anillos, colgantes, guantes y capas."
 	]
 	quest.0F3C81BC72505E50.title: "Accesorios"
+	quest.0F927586157D83CD.quest_desc: [
+		"En Eternal Starlight: aquí duerme el gólem de luz estelar."
+	]
+	quest.0F927586157D83CD.title: "Forja del gólem"
 	quest.0FA40C6B185FC650.quest_desc: [
 		"Ventanas con cortinas y puertas de granero, de jardín, japonesas…"
 	]
 	quest.0FA40C6B185FC650.title: "Ventanas y puertas"
 	quest.107B88EEA4A84DC1.quest_desc: [
 		"Una dimensión de cielos estrellados."
+		""
+		"Para entrar, busca unas ruinas de portal de Eternal Starlight en la superficie y sigue las instrucciones del libro que hay dentro."
+		"Es la dimensión más bonita del pack: cielos de estrellas, mares de cristal y bosques escarlata."
 	]
 	quest.107B88EEA4A84DC1.title: "Eternal Starlight"
 	quest.10CD5DA152E3AC42.quest_desc: [
@@ -127,6 +353,10 @@
 		"Pon un gancho en cada extremo y une la cuerda. Baja colgado a toda velocidad."
 	]
 	quest.10F689F4930495D0.title: "Tirolina"
+	quest.112E1B72BEA00AD6.quest_desc: [
+		"Incendium: aldeas piglin donde se puede comerciar con oro."
+	]
+	quest.112E1B72BEA00AD6.title: "Aldea piglin"
 	quest.11E085B2EACF64E2.quest_desc: [
 		"&6Cómo funciona:&r una torre de depósitos de acero con el controlador abajo y salidas en cada piso."
 		"Calienta el crudo y en cada salida sale un producto: gasolina, diésel, queroseno, nafta…"
@@ -140,6 +370,10 @@
 		"Vehículos terrestres hechos con Create."
 	]
 	quest.12F8E41C00AE2697.title: "Ruedas"
+	quest.1310A6B8532F849F.quest_desc: [
+		"Paredes de granito de cientos de bloques."
+	]
+	quest.1310A6B8532F849F.title: "Acantilados de Yosemite"
 	quest.133073508B481998.quest_desc: [
 		"Suenan con el viento. Más fuerte cuando llueve."
 	]
@@ -148,6 +382,11 @@
 		"Lleva tu música a cualquier sitio."
 	]
 	quest.13429A94F8493F39.title: "Radio portátil"
+	quest.143CFA362DB8F4DA.quest_desc: [
+		"Diez bloques de obsidiana forman el portal. Enciéndelo con mechero o con fuego."
+		"&6Siguiente paso:&r con hierro y Create podréis automatizar todo esto. Empieza el capítulo de &eCreate: Andesita&r."
+	]
+	quest.143CFA362DB8F4DA.title: "Rumbo al Nether"
 	quest.1456D77C3852179F.quest_desc: [
 		"Beach Party: cócteles, tumbonas y radio. Vacaciones en la playa."
 	]
@@ -156,14 +395,26 @@
 		"Immersive Vehicles: monta un coche en el banco de vehículos. Marca la misión cuando conduzcas uno."
 	]
 	quest.14C39387EC6B4352.title: "Coche"
+	quest.154A379E86CB0291.quest_desc: [
+		"Cinco de los biomas más especiales del pack. Quien llegue a todos se gana el título de trotamundos."
+	]
+	quest.154A379E86CB0291.quest_subtitle: "Para los más viajeros"
+	quest.154A379E86CB0291.title: "Trotamundos"
 	quest.1603E98CBFE81D90.quest_desc: [
 		"Guarda miles de objetos."
+		""
+		"&6Siguiente paso:&r ya tenéis latón. Se abren &eLogística y trenes&r, &eElectricidad&r, &eNether y End&r y muchos capítulos secundarios."
 	]
 	quest.1603E98CBFE81D90.title: "Almacén"
 	quest.16529C5EA9BC80CE.quest_desc: [
 		"Requiere eco reforzado del Otro Lado."
+		""
+		"El reactor nuclear da una barbaridad de energía, pero se puede fundir si se calienta demasiado. Leed la guía de New Age antes de encenderlo."
 	]
 	quest.16529C5EA9BC80CE.title: "Reactor nuclear"
+	quest.175791CD7ECB4C8C.quest_desc: [
+		"Mete un proyectil y varias cargas de pólvora por la boca del cañón (o automáticamente con un cargador). Más pólvora, más lejos."
+	]
 	quest.175791CD7ECB4C8C.title: "Munición"
 	quest.179E76B8C4211413.quest_desc: [
 		"Farolas, lámparas de araña y luces de pared."
@@ -175,8 +426,23 @@
 	quest.181E74B9F1BB6F60.title: "Paraguas"
 	quest.1A0606CD9FD77224.quest_desc: [
 		"Un pequeño paso…"
+		""
+		"En la Luna la gravedad es baja: saltad con cuidado. Hay una aldea de lunarianos que comercian queso."
+		"&6Siguiente paso:&r el capítulo &e🚀 Ad Astra a fondo&r para bases con aire, rovers y más."
 	]
+	quest.1A0606CD9FD77224.quest_subtitle: "Un pequeño paso…"
 	quest.1A0606CD9FD77224.title: "¡La Luna!"
+	quest.1B5CF4D00BFBE784.quest_desc: [
+		"El mejor traje espacial: vuela con él como con un jetpack."
+	]
+	quest.1B5CF4D00BFBE784.title: "Traje propulsor"
+	quest.1C03CF0FD4A0F375.quest_desc: [
+		"Un vehículo de vía a pedales. Para inspeccionar la línea sin montar un tren."
+	]
+	quest.1C03CF0FD4A0F375.title: "Dresina"
+	quest.1C062C22816CA5F3.quest_desc: [
+		"Con el nivel 3 llegáis a los planetas calientes. Preparad trajes de netherita."
+	]
 	quest.1C062C22816CA5F3.title: "Cohete T3"
 	quest.1C95236C3338AF4A.quest_desc: [
 		"&6Cómo funciona:&r abre la mochila (tecla &eB&r o clic derecho) y mete las mejoras en las ranuras de la izquierda."
@@ -188,6 +454,15 @@
 		"Gasolina o diésel → muchísima rotación. Los motores grandes mueven fábricas enteras."
 	]
 	quest.1E4CF9476A943850.title: "Motores de combustión"
+	quest.1F8AD8B1A9E9FB40.quest_desc: [
+		"Structory: una casa antigua con historias que contar."
+	]
+	quest.1F8AD8B1A9E9FB40.title: "Mansión abandonada"
+	quest.1F9529498308461A.quest_desc: [
+		"La polea de ascensor sube y baja una cabina con paradas en cada piso (pon contactos de redstone en cada parada)."
+		"La polea de cuerda baja cualquier estructura colgada."
+	]
+	quest.1F9529498308461A.title: "Ascensor"
 	quest.2064FDA8DCA21A08.quest_desc: [
 		"Islas flotando sobre el agua."
 	]
@@ -196,6 +471,14 @@
 		"Ve a través de los ojos de un espectro domesticado."
 	]
 	quest.2081CD040035B8EE.title: "Catalejo espectral"
+	quest.21AF8FF15C7CCC15.quest_desc: [
+		"En la nieve vive el iceologer, que lanza bloques de hielo."
+	]
+	quest.21AF8FF15C7CCC15.title: "Cabaña del iceologer"
+	quest.22563CC282AE5E94.quest_desc: [
+		"Steam 'n' Rails: un semáforo de brazo clásico que se mueve con la señal."
+	]
+	quest.22563CC282AE5E94.title: "Semáforo"
 	quest.228F61B6D12C28D0.quest_desc: [
 		"Imprescindible."
 	]
@@ -204,9 +487,18 @@
 		"Cuatro árboles con poderes: el del tiempo acelera lo que hay cerca, el de transformación cambia el bioma, el minero saca minerales y el clasificador ordena cofres."
 	]
 	quest.22DDF806B7F610C6.title: "Árboles mágicos"
+	quest.230F2B7F88DE762F.quest_desc: [
+		"Envía una señal de redstone sin cables. Pon dos objetos iguales en las ranuras de frecuencia de los dos enlaces y quedan emparejados."
+		"Uno en modo &eemisor&r y otro en &ereceptor&r (clic derecho con la llave)."
+	]
+	quest.230F2B7F88DE762F.title: "Enlace de redstone"
 	quest.23844A3DF4751934.quest_desc: [
 		"Prepárate bien."
+		""
+		"Tres calaveras de esqueleto wither sobre arena de almas en forma de T. Invocadlo lejos de casa (o bajo tierra)."
+		"Suelta una estrella del Nether: la necesitaréis para un faro y para armaduras."
 	]
+	quest.23844A3DF4751934.quest_subtitle: "Peligro de explosión"
 	quest.23844A3DF4751934.title: "El Wither"
 	quest.23AF7A4EECF28A39.quest_desc: [
 		"Serene Seasons: hay primavera, verano, otoño e invierno. Cada cultivo solo crece en algunas estaciones."
@@ -225,16 +517,27 @@
 		"Corres más rápido y subes bloques sin saltar."
 	]
 	quest.24F7335CAE20DBB6.title: "Zapatillas veloces"
+	quest.262EBACB9F5933E1.quest_desc: [
+		"Las noches son más duras de lo normal: hay monstruos nuevos (Creeper Overhaul, Enderman Overhaul…) y lunas de sangre."
+		"Un escudo para y bloquea casi cualquier golpe: tenlo siempre en la mano izquierda."
+	]
+	quest.262EBACB9F5933E1.title: "Bien protegidos"
 	quest.26850F4EDD3512F9.quest_desc: [
 		"La Hidra suelta sangre de fuego. Con ella y hierro de madera haces lingotes ardientes."
 	]
 	quest.26850F4EDD3512F9.title: "Sangre de fuego"
 	quest.28673754C8C3228B.quest_desc: [
 		"Encuentra y extrae crudo."
+		""
+		"El escáner de petróleo enseña dónde hay crudo bajo tus pies. Monta encima la bomba de balancín."
 	]
 	quest.28673754C8C3228B.title: "Bombeo de petróleo"
 	quest.29240E334E1428ED.quest_desc: [
 		"Incendium y YUNG's lo hacen mucho más peligroso."
+		""
+		"Con Incendium el Nether tiene biomas nuevos y estructuras enormes, y con YUNG's las fortalezas son laberintos."
+		"Llevad resistencia al fuego, bloques para puentes y un pico de diamante."
+		"&6Siguiente paso:&r el capítulo &e🔥 El Nether a fondo&r."
 	]
 	quest.29240E334E1428ED.title: "El Nether"
 	quest.299D51F3FAB9A07E.quest_desc: [
@@ -266,14 +569,33 @@
 		"Tiene varios modos (fila, muro, área…). Mira en Opciones → Controles la tecla para cambiarlos."
 	]
 	quest.2DC094D7CC130452.title: "Varita de construcción"
+	quest.2E65F6403A038A28.quest_desc: [
+		"En las fortalezas del Nether (con YUNG's son enormes). Las varas de blaze alimentan pociones, quemadores y el portal del End."
+	]
+	quest.2E65F6403A038A28.title: "Cazador de blazes"
+	quest.2F45AD801DF68585.quest_desc: [
+		"Agua y palmeras en mitad del desierto."
+	]
+	quest.2F45AD801DF68585.title: "Oasis"
 	quest.2F6852C21758594D.quest_desc: [
 		"Vierte el acero fundido en la mesa de colada para hacer lingotes."
 	]
 	quest.2F6852C21758594D.title: "Acero de TFMG"
+	quest.2F96C2A770DC7515.quest_desc: [
+		"En el Bosque Crepuscular. Escaleras, trampas y un mago muy poco amable."
+	]
+	quest.2F96C2A770DC7515.title: "Torre del Lich"
 	quest.2FACA78117B1370A.quest_desc: [
 		"Láminas de hierro, cobre y oro."
+		""
+		"La prensa va encima de un depósito o una cinta. Aplasta lo que pase por debajo."
+		"Láminas de hierro, cobre y oro: las piden casi todas las máquinas a partir de aquí."
 	]
 	quest.2FACA78117B1370A.title: "Prensa mecánica"
+	quest.2FBC845A6AC5F984.quest_desc: [
+		"Terralith: cerezos en flor en un valle tranquilo. Perfecto para una casa japonesa."
+	]
+	quest.2FBC845A6AC5F984.title: "Valle de los cerezos"
 	quest.30D9D64EE7CDDEE2.quest_desc: [
 		"Lánzalo y te arrastra hasta donde se clave."
 	]
@@ -289,18 +611,34 @@
 		"Encima del yacimiento: la base abajo, la manivela con rotación y el martillo encima. Saca crudo sin parar."
 	]
 	quest.32A7FCBC35AEDEBA.title: "Bomba de balancín"
+	quest.32E9FAB47BC66506.quest_desc: [
+		"Flores que brillan de noche."
+	]
+	quest.32E9FAB47BC66506.title: "Pradera reluciente"
 	quest.33726D4BA74E9F9F.quest_desc: [
 		"Calor extremo: lleva el traje de netherita."
+		""
+		"Venus tiene lluvia ácida y Mercurio un calor brutal. Sin traje de netherita no duraréis nada."
 	]
 	quest.33726D4BA74E9F9F.title: "Venus y Mercurio"
 	quest.33EA30888962019F.quest_desc: [
 		"Sin él, en el espacio no se respira."
+		""
+		"El traje necesita oxígeno: llénalo en el cargador de oxígeno. En el espacio, cuando se acaba el aire, te ahogas."
 	]
 	quest.33EA30888962019F.title: "Traje espacial"
 	quest.345542E62A1F8248.quest_desc: [
 		"Calor para el mezclador. Atrapa un blaze en el Nether o en un spawner."
+		""
+		"Atrapa un blaze con el quemador vacío (clic derecho sobre él) o rompiendo un generador de blazes de una fortaleza."
+		"Aliméntalo con carbón o madera. Con un pastel de blaze se pone al rojo (súper calor)."
 	]
 	quest.345542E62A1F8248.title: "Quemador de blaze"
+	quest.3475668A12BF54A2.quest_desc: [
+		"Pisad el yermo lunar, los cañones de Marte, los páramos de Venus y los picos helados de Glacio."
+	]
+	quest.3475668A12BF54A2.quest_subtitle: "Cuatro planetas, una misión"
+	quest.3475668A12BF54A2.title: "Turista interplanetario"
 	quest.34AFCBD22AD1E510.quest_desc: [
 		"Desmonta objetos para recuperar parte de sus materiales."
 	]
@@ -309,6 +647,10 @@
 		"Escalated: escaleras y pasillos mecánicos que te llevan solos. Necesitan rotación."
 	]
 	quest.35F3D1784AFAD682.title: "Escaleras mecánicas"
+	quest.375CC8F82AC69323.quest_desc: [
+		"Racimos morados colgando de los árboles."
+	]
+	quest.375CC8F82AC69323.title: "Arboleda de glicinias"
 	quest.391539E015BB6E09.quest_desc: [
 		"Guarda tus niveles en el libro (clic derecho) y sácalos cuando los necesites. Así no los pierdes al morir."
 	]
@@ -318,23 +660,70 @@
 		"Usa experiencia y lapislázuli como la normal."
 	]
 	quest.393C48BEB8D66F24.title: "Mesa avanzada"
+	quest.394DF0157A175DBB.quest_desc: [
+		"Con cuatro cristales en el portal de salida el dragón vuelve a aparecer. ¿Revancha?"
+	]
+	quest.394DF0157A175DBB.title: "Cristales del End"
+	quest.3A494EF30942BDD5.quest_desc: [
+		"Monta cañones en tu barco (clic derecho con el cañón en la cubierta) y dispara balas de cañón. Para piratas."
+	]
 	quest.3A494EF30942BDD5.title: "Cañones navales"
+	quest.3A936837C6506411.quest_desc: [
+		"El tanque de aire y el casco de buceo dejan respirar bajo el agua mientras quede aire en el tanque."
+		"Recarga el tanque poniéndolo en el suelo conectado a rotación."
+	]
+	quest.3A936837C6506411.title: "Equipo de buceo"
+	quest.3C71022FD4054FEB.quest_desc: [
+		"Bloques para que la locomotora parezca de verdad: calderas, cajas de humo, ventanas y chimeneas con humo."
+	]
+	quest.3C71022FD4054FEB.title: "Chimeneas y locometal"
 	quest.3D10B968C8643943.quest_desc: [
 		"Pon una waystone en la base y viaja entre todas las que actives."
+		""
+		"Las waystones aparecen también en las aldeas: actívalas al pasar y quedan en tu lista."
+		"Viajar cuesta un poco de experiencia según la distancia. Con un pergamino de teletransporte es gratis."
 	]
 	quest.3D10B968C8643943.title: "Casa con teletransporte"
 	quest.3D3E961253C32958.quest_desc: [
 		"Create Ore Excavation: vetas infinitas bajo tierra."
 	]
 	quest.3D3E961253C32958.title: "Buscador de vetas"
+	quest.3E1EF0F0620EFA1F.quest_desc: [
+		"Meadow: casas alpinas con queso y vacas de montaña."
+	]
+	quest.3E1EF0F0620EFA1F.title: "Chalet de montaña"
+	quest.3F337D8A4F8094B3.quest_desc: [
+		"Biomes O' Plenty: un jardín bajo las auroras boreales."
+	]
+	quest.3F337D8A4F8094B3.title: "Jardín de auroras"
 	quest.3F6C339EEAD8A199.quest_desc: [
 		"Automatiza cualquier acción con la mano."
+		""
+		"El desplegador hace lo que harías tú con la mano: colocar, usar objetos, atacar, aplicar materiales…"
+		"El brazo mecánico coge objetos de un sitio y los deja en otro: elige entradas y salidas con clic derecho antes de colocarlo."
 	]
 	quest.3F6C339EEAD8A199.title: "Brazos mecánicos"
 	quest.3FDAB0B90970D6D6.quest_desc: [
 		"Hace flotar lo que construyas."
 	]
 	quest.3FDAB0B90970D6D6.title: "Levitita"
+	quest.4010A5E2E761EBBD.quest_desc: [
+		"La sierra tala árboles al moverse; el rodillo pavimenta caminos mientras avanza un tren o un artefacto."
+	]
+	quest.4010A5E2E761EBBD.title: "Sierra y rodillo"
+	quest.40C31FAB86F6613A.quest_desc: [
+		"Necesitas una vara de blaze del Nether. Las pociones de visión nocturna, resistencia al fuego y regeneración salvan vidas."
+		"&6Truco:&r deja el soporte junto a la base: en el Nether os hará falta resistencia al fuego."
+	]
+	quest.40C31FAB86F6613A.title: "Alquimia"
+	quest.412F937B515FE0D0.quest_desc: [
+		"Niebla, árboles negros y algo que os mira."
+	]
+	quest.412F937B515FE0D0.title: "Bosque ominoso"
+	quest.417DCA1886972F28.quest_desc: [
+		"Selva, cascadas y agua turquesa."
+	]
+	quest.417DCA1886972F28.title: "Cuenca tropical"
 	quest.42BDFE68C6213C52.quest_desc: [
 		"Con el &econector de cable&r y un &efiltro&r eliges qué objetos entran en cada cofre de la red."
 		"Así el mineral va a un cofre, la comida a otro… sin ordenar a mano."
@@ -342,6 +731,8 @@
 	quest.42BDFE68C6213C52.title: "Filtros"
 	quest.42E730DE2A5B9B42.quest_desc: [
 		"Portal en una ciudad antigua de la Oscuridad Profunda."
+		""
+		"Necesitas un corazón de las profundidades (lo suelta el Warden) para encender el portal del Otro Lado, que está en las ciudades antiguas."
 	]
 	quest.42E730DE2A5B9B42.title: "El Otro Lado"
 	quest.43385B06A7AB0A3A.quest_desc: [
@@ -349,6 +740,10 @@
 		"Hay de todas las maderas, con puertas de cristal o encimeras. Perfectos para que la casa quede bonita y ordenada."
 	]
 	quest.43385B06A7AB0A3A.title: "Cajones y armarios"
+	quest.434FDE9A7DD66A8A.quest_desc: [
+		"Alguien encendió una luz al final del mundo."
+	]
+	quest.434FDE9A7DD66A8A.title: "Faro del End"
 	quest.43B89ADEE829E5E9.quest_desc: [
 		"Bloqueado: pide un mecanismo de precisión de Create."
 	]
@@ -357,6 +752,18 @@
 		"El metal de Galosphere: con él haces la armadura de esterlina."
 	]
 	quest.43F887CBF4D80E89.title: "Paladio"
+	quest.44961A60F7CF3ECB.quest_desc: [
+		"Para pociones de regeneración y el cristal del End."
+	]
+	quest.44961A60F7CF3ECB.title: "Lágrimas de ghast"
+	quest.45BA0F5A5E7CB596.quest_desc: [
+		"YUNG's: puzzles y trampas entre lianas."
+	]
+	quest.45BA0F5A5E7CB596.title: "Templo de la jungla"
+	quest.46607C5A7AC76288.quest_desc: [
+		"En el espacio el sol brilla siempre (excepto de noche en el planeta). Placas para la base."
+	]
+	quest.46607C5A7AC76288.title: "Energía solar"
 	quest.47A4C875BF63EF62.quest_desc: [
 		"Puentes de cuerda y piedra, y caminos con dibujo."
 	]
@@ -365,21 +772,66 @@
 		"Chimeneas que echan humo de verdad."
 	]
 	quest.48F058B24A6D5B61.title: "Chimeneas"
+	quest.49FD1F104EA96F6B.quest_desc: [
+		"Troncos de 3×3 que llegan a las nubes."
+	]
+	quest.49FD1F104EA96F6B.title: "Bosque de secuoyas"
+	quest.4A336384D3200E74.quest_desc: [
+		"Nature's Spirit: una aldea bajo árboles morados en flor."
+	]
+	quest.4A336384D3200E74.title: "Aldea de las glicinias"
+	quest.4A8C06A2C8AB4129.quest_desc: [
+		"&6Cómo funciona:&r la bomba necesita rotación y empuja el fluido en la dirección de su flecha."
+		"Las tuberías se conectan solas. Con la llave inglesa cierras o abres una cara."
+		"Una bomba mueve el fluido hasta unos 16 bloques; para más distancia pon varias en fila."
+	]
+	quest.4A8C06A2C8AB4129.title: "Tuberías"
 	quest.4AA9EF474B15ED78.quest_desc: [
 		"El primer jefe del bosque."
+		""
+		"La Naga vive en un patio de piedra rodeado de setos. Es una serpiente gigante: esquiva sus embestidas y golpea la cabeza."
+		"Suelta escamas para una armadura muy buena."
 	]
 	quest.4AA9EF474B15ED78.title: "La Naga"
+	quest.4AFDD7E259216582.quest_desc: [
+		"Las libélulas viven junto al agua. Sus alas sirven para pociones de velocidad."
+	]
 	quest.4AFDD7E259216582.title: "Alas de libélula"
+	quest.4B0936E371DBAF86.quest_desc: [
+		"Las praderas del Aether."
+	]
+	quest.4B0936E371DBAF86.title: "Pradera del cielo"
+	quest.4B35A0A4300FAE0B.quest_desc: [
+		"Los lunarianos viven en la Luna y comercian con queso y minerales."
+	]
+	quest.4B35A0A4300FAE0B.title: "Aldea lunar"
+	quest.4BDD324D743894FF.quest_desc: [
+		"Towns and Towers: aldeas con estilos de todo el mundo. Esta, de casas de entramado."
+	]
+	quest.4BDD324D743894FF.title: "Aldea tudor"
 	quest.4CB7604EA0487A0F.quest_desc: [
 		"Seaworthy Boats: barcos mejores hechos en el astillero."
 	]
 	quest.4CB7604EA0487A0F.title: "Astillero"
 	quest.4D593355420100E7.quest_desc: [
 		"Mucha más energía que el agua."
+		""
+		"El motor de vapor va sobre un depósito de agua calentado por quemadores de blaze. Cuantos más quemadores y más grande el depósito, más motores mueve."
+		"Es la energía de una fábrica grande."
 	]
 	quest.4D593355420100E7.title: "Motor de vapor"
+	quest.4D8A3CED5EB24E8C.quest_desc: [
+		"Bajo la superficie hay lunarianos corrompidos guardando tesoros."
+	]
+	quest.4D8A3CED5EB24E8C.title: "Mazmorra lunar"
+	quest.4E24DFE564B6CF0B.quest_desc: [
+		"El extensor de pulso alarga las señales; el solicitador de redstone pide paquetes automáticamente cuando recibe señal."
+	]
+	quest.4E24DFE564B6CF0B.title: "Lógica"
 	quest.4EF4F96EC2BF6381.quest_desc: [
 		"Trenes automáticos entre estaciones."
+		""
+		"Escribe en el horario: ir a estación A, esperar X segundos, ir a estación B… y dáselo al maquinista (un mob sentado en los controles, o un aldeano)."
 	]
 	quest.4EF4F96EC2BF6381.title: "Horarios"
 	quest.4F03A1292BFD0DAF.quest_desc: [
@@ -410,6 +862,14 @@
 		"Árboles morados en flor."
 	]
 	quest.512E8D4178889FB4.title: "Claro de jacarandas"
+	quest.528946E63DBD3C55.quest_desc: [
+		"Eternal Starlight: hojas rojas bajo un cielo de estrellas."
+	]
+	quest.528946E63DBD3C55.title: "Bosque escarlata"
+	quest.531D84C6BD655DE1.quest_desc: [
+		"En Venus viven los pygros, primos lejanos de los piglins."
+	]
+	quest.531D84C6BD655DE1.title: "Aldea pygro"
 	quest.53985F8D029FA138.quest_desc: [
 		"Lo suelta el Warden. Es la llave del Otro Lado."
 	]
@@ -420,6 +880,8 @@
 	quest.547D0D21C4D0CEC2.title: "Muebles de Macaw"
 	quest.54D4420BA0A9FF04.quest_desc: [
 		"Necesario para alear el latón."
+		""
+		"El mezclador va encima del cuenco. Con calor debajo (un quemador de blaze) hace aleaciones y recetas especiales."
 	]
 	quest.54D4420BA0A9FF04.title: "Mezclador y cuenco"
 	quest.55B53E69D7F04965.quest_desc: [
@@ -433,8 +895,14 @@
 	quest.5687EEAD2EEC860D.title: "Vino"
 	quest.56FD9A8B4093C81E.quest_desc: [
 		"Viaja tú mismo a toda velocidad."
+		""
+		"Entra en la boca del hipertubo con energía y sales disparado por el tubo hasta el otro extremo. Como el metro, pero más rápido."
 	]
 	quest.56FD9A8B4093C81E.title: "Hypertubos"
+	quest.570DFD7F7EB0B585.quest_desc: [
+		"Los guardianes de los bastiones. No se dejan sobornar con oro."
+	]
+	quest.570DFD7F7EB0B585.title: "Piglin bruto"
 	quest.579BC1977C00C9A9.quest_desc: [
 		"Spirit Companions: un espíritu acompañante que te sigue."
 	]
@@ -443,6 +911,14 @@
 		"Vista: televisores, visores y cintas para enseñar imágenes en casa."
 	]
 	quest.57E5C60A0322D0C4.title: "Televisión"
+	quest.581368AFCB064033.quest_desc: [
+		"Islas que flotan sobre las nubes, sin portales ni magia."
+	]
+	quest.581368AFCB064033.title: "Tierras del cielo"
+	quest.582FA6BB6D6AD17B.quest_desc: [
+		"Cambia de vía con una palanca o automáticamente según el horario del tren."
+	]
+	quest.582FA6BB6D6AD17B.title: "Desvíos"
 	quest.58620F42EB3D5446.quest_desc: [
 		"Los ciervos las pierden con el tiempo."
 	]
@@ -463,8 +939,15 @@
 		"El jefe más duro de la dimensión. ¡Eternal Starlight completado!"
 	]
 	quest.58D13E65191AE630.title: "La Monstruosidad Lunar"
+	quest.5925A371412B94A1.quest_desc: [
+		"Para darse un baño."
+	]
+	quest.5925A371412B94A1.title: "Aguas termales"
 	quest.595B41781DEE5859.quest_desc: [
 		"Cosechadoras y taladros en artefactos móviles."
+		""
+		"Pon la cosechadora y el taladro en un artefacto que se mueva (rodamiento, pistón o tren) y recogen todo lo que tocan."
+		"Una granja de trigo o de árboles automática ahorra horas."
 	]
 	quest.595B41781DEE5859.title: "Granja automática"
 	quest.5A2C0899857E757A.quest_desc: [
@@ -473,12 +956,18 @@
 	quest.5A2C0899857E757A.title: "Pincel de diamante"
 	quest.5A399B4EF840495A.quest_desc: [
 		"🔒 Desbloquea: la mesa de la NASA (cohetes). ¡Guárdalo!"
+		""
+		"&6¿Por qué un trofeo?&r La mesa de la NASA pide el trofeo como ingrediente. Así el espacio llega después de la aventura, no antes."
 	]
+	quest.5A399B4EF840495A.quest_subtitle: "Llave del espacio"
 	quest.5A399B4EF840495A.title: "Trofeo del Lich"
 	quest.5B88C6672C67EECD.quest_desc: [
 		"Better Archeology: pinceles mejores que excavan más rápido. Úsalo en arena y grava sospechosas."
 	]
 	quest.5B88C6672C67EECD.title: "Pincel de hierro"
+	quest.5B8C0E8647C8A090.quest_desc: [
+		"Llama a tus perros desde lejos, mándales sentarse o seguirte con un solo botón."
+	]
 	quest.5B8C0E8647C8A090.title: "Silbato"
 	quest.5BA917B587D16313.quest_desc: [
 		"Create Big Cannons."
@@ -504,6 +993,9 @@
 		"Pon el &eterminal&r pegado al conector: verás todo lo de la red y podrás buscar por nombre."
 	]
 	quest.5DEF2469F59D2575.title: "Red de almacenamiento"
+	quest.5FD3740067BF011A.quest_desc: [
+		"La perforadora va sobre una veta (búscala con el buscador) y necesita rotación y un taladro. Saca mineral para siempre."
+	]
 	quest.5FD3740067BF011A.title: "Perforadora"
 	quest.5FD7C087A106C91A.quest_desc: [
 		"Planea y sube con hélices en la espalda."
@@ -515,8 +1007,14 @@
 	quest.5FF22E5800CD2BA9.title: "Secuoyas gigantes"
 	quest.5FF8E48AD424E2B5.quest_desc: [
 		"Llena el traje y el cohete."
+		""
+		"El cargador de oxígeno saca aire del agua (o de árboles con el distribuidor). La refinería convierte petróleo en combustible de cohete."
 	]
 	quest.5FF8E48AD424E2B5.title: "Oxígeno y combustible"
+	quest.607368F98F0614C7.quest_desc: [
+		"Una fortaleza flotante en el vacío."
+	]
+	quest.607368F98F0614C7.title: "Castillo del End"
 	quest.61662439EFDC9633.quest_desc: [
 		"El de crecimiento hace crecer las plantas de alrededor; los demás tienen otros poderes."
 	]
@@ -525,10 +1023,18 @@
 		"En lo más alto de la torre oscura. Reúne carminita de sus ghasts."
 	]
 	quest.62704C4B4E37488D.title: "Ur-Ghast"
+	quest.6289F10F394E4E66.quest_desc: [
+		"YUNG's: la bruja tiene mejor casa ahora."
+	]
+	quest.6289F10F394E4E66.title: "Cabaña de bruja"
 	quest.62FECF61DCD51CC4.quest_desc: [
 		"Rápido y divertido."
 	]
 	quest.62FECF61DCD51CC4.title: "Biplano"
+	quest.632F3F6BF8F849E9.quest_desc: [
+		"Un molino de viento en mitad del campo."
+	]
+	quest.632F3F6BF8F849E9.title: "Molino"
 	quest.63E88963CAC4A05E.quest_desc: [
 		"Copycats+: clic derecho con cualquier bloque y el imitador copia su aspecto. Rampas, losas y vigas de cualquier material."
 	]
@@ -542,6 +1048,16 @@
 		"Create Sifter: grava y arena dan minerales."
 	]
 	quest.64D47D824D495DFC.title: "Tamiz"
+	quest.64DC4934F6C9788F.quest_desc: [
+		"La &ecaja de cambios&r reparte la rotación en cuatro direcciones."
+		"La &esecuenciada&r gira un número exacto de grados: perfecta para puentes levadizos y puertas."
+		"El &econtrolador de velocidad&r fija las RPM que quieras."
+	]
+	quest.64DC4934F6C9788F.title: "Cajas de cambios"
+	quest.64E6F5C0DC3C62D2.quest_desc: [
+		"Desde el menú del cohete puedes ir a la órbita de un planeta y montar ahí una estación espacial."
+	]
+	quest.64E6F5C0DC3C62D2.title: "Estación orbital"
 	quest.65279A42C87F19E2.quest_desc: [
 		"&6Cómo funciona:&r agachado + clic derecho sobre un terminal para enlazarlo. Luego ábrelo desde cualquier sitio cercano."
 		"El avanzado llega mucho más lejos."
@@ -551,6 +1067,15 @@
 		"Taladro portátil y gancho para escalar."
 	]
 	quest.656CE552A9308F25.title: "Herramientas mecánicas"
+	quest.65755EBC2627732E.quest_desc: [
+		"Números y letras brillantes, muy retro. Se escriben con una etiqueta o un enlace de pantalla."
+	]
+	quest.65755EBC2627732E.title: "Tubos Nixie"
+	quest.66665A88D4EA9D2A.quest_desc: [
+		"Rodéala con 15 librerías dejando un bloque de aire entre medias para el nivel máximo."
+		"En el capítulo &eEncantamientos&r está la mesa avanzada, que deja elegir el encantamiento exacto."
+	]
+	quest.66665A88D4EA9D2A.title: "Mesa de encantar"
 	quest.66FF0771D2989D50.quest_desc: [
 		"Immersive Vehicles también tiene aviones y helicópteros."
 	]
@@ -559,12 +1084,21 @@
 		"Galosphere: cuevas nuevas con cristales de colores. La alurita y la lumiere brillan y sirven para lámparas y herramientas."
 	]
 	quest.68047FD464B2D7F2.title: "Cristales de las cuevas"
+	quest.684C743CEE6BC42F.quest_desc: [
+		"Galosphere: cuevas de amatista y alurita."
+	]
+	quest.684C743CEE6BC42F.title: "Cañones de cristal"
 	quest.68BF60A3875A575E.quest_desc: [
 		"La logística de Create 6: pide objetos y llegan en paquete."
+		""
+		"El empaquetador mete objetos en cajas de cartón con una dirección. El registro de existencias (stock ticker) te deja pedir lo que quieras de tu almacén."
+		"Los paquetes viajan por cintas, tubos, trenes o ranas mecánicas hasta su dirección."
 	]
 	quest.68BF60A3875A575E.title: "Paquetes"
 	quest.68C8BCD222C566CE.quest_desc: [
 		"Petróleo, refinería y motores diésel."
+		""
+		"Los motores diésel dan muchísima rotación. Primero hay que destilar el petróleo en una torre."
 	]
 	quest.68C8BCD222C566CE.title: "Diésel"
 	quest.697A142AB4202737.quest_desc: [
@@ -575,6 +1109,10 @@
 		"End's Delight: hasta el dragón se puede cocinar."
 	]
 	quest.69B161C29AA7CD65.title: "Cocina del End"
+	quest.6A0CE185154BE774.quest_desc: [
+		"Llena el depósito del tren en la estación con combustible líquido."
+	]
+	quest.6A0CE185154BE774.title: "Repostaje"
 	quest.6B2E84A9E35DEE93.quest_desc: [
 		"Revela tus carretes."
 	]
@@ -583,12 +1121,21 @@
 		"Brotan por toda la dimensión y son la base de muchas recetas."
 	]
 	quest.6C00A572EACAA2D6.title: "Cristales de luz estelar"
+	quest.6DF5BABFCDDA6A6A.quest_desc: [
+		"En el Bosque Crepuscular: árboles de arcoíris y hadas de luz."
+	]
+	quest.6DF5BABFCDDA6A6A.title: "Bosque encantado"
 	quest.6EDF145D24D08FDB.quest_desc: [
 		"Steam 'n' Rails añade vías de todos los materiales."
+		""
+		"Pon vías con clic derecho y arrastra hasta el destino: Create traza curvas y cuestas solo."
 	]
 	quest.6EDF145D24D08FDB.title: "Vías"
 	quest.700CCDB5BA76105B.quest_desc: [
 		"Más espacio para explorar. Se mejora con hierro, oro y diamante."
+		""
+		"Lleva la mochila en la espalda (se ve puesta) o en una ranura de accesorio. Tecla &eB&r para abrirla."
+		"Más adelante, el capítulo de &eAlmacenamiento&r explica las mejoras: imán, recogida, fabricación…"
 	]
 	quest.700CCDB5BA76105B.title: "Mochila"
 	quest.7099EB6D5C5F2D80.quest_desc: [
@@ -597,11 +1144,17 @@
 	quest.7099EB6D5C5F2D80.title: "Batería cinética"
 	quest.723F5A176DC1AFBF.quest_desc: [
 		"Ad Astra: el acero sale del alto horno y el compresor hace placas."
+		""
+		"El acero de Ad Astra sale del alto horno de etrión o fundiendo hierro con carbón. El compresor hace placas."
 	]
 	quest.723F5A176DC1AFBF.title: "Acero"
 	quest.727029D9FD2D2210.quest_desc: [
 		"Bloqueada: pide 2 mecanismos de precisión y un trofeo del Lich."
+		""
+		"La mesa de la NASA fabrica cohetes y sus piezas (motor, tanque, aletas, punta)."
+		"&cBloqueada:&r pide 2 mecanismos de precisión y un trofeo del Lich, así que antes tenéis que dominar Create y el Bosque Crepuscular."
 	]
+	quest.727029D9FD2D2210.quest_subtitle: "Bloqueada hasta tener precisión + trofeo"
 	quest.727029D9FD2D2210.title: "Mesa de la NASA"
 	quest.7330B11B2598FDBA.quest_desc: [
 		"Cerezos nevados."
@@ -620,10 +1173,18 @@
 		"Muy de Create. Muy de fábrica."
 	]
 	quest.76B0F453DFECB750.title: "Armadura steampunk"
+	quest.76E45ABE5840A7F8.quest_desc: [
+		"End's Delight: fogón del End y shulker a la parrilla."
+	]
+	quest.76E45ABE5840A7F8.title: "Cocina del End"
 	quest.778521E3D9E35904.quest_desc: [
 		"Create Aeronautics: convierte construcciones en objetos con física."
 	]
 	quest.778521E3D9E35904.title: "Física"
+	quest.77A9085B1DB3C8D8.quest_desc: [
+		"Base de la poción de resistencia al fuego: imprescindible aquí abajo."
+	]
+	quest.77A9085B1DB3C8D8.title: "Crema de magma"
 	quest.783D8B13BB0E9CCD.quest_desc: [
 		"En el Otro Lado. Silencio absoluto."
 	]
@@ -636,6 +1197,10 @@
 		"Supplementaries: tarros, sacos, señales de camino que apuntan a tu casa, globos terráqueos, relojes y mil cosas más."
 	]
 	quest.7B2CF4E28BE74E77.title: "Detalles"
+	quest.7C22C62D0C04B53E.quest_desc: [
+		"Tres calaveras para invocar al Wither. Un encantamiento de botín ayuda mucho."
+	]
+	quest.7C22C62D0C04B53E.title: "Calaveras"
 	quest.7E8E5B3D6DE5FED7.quest_desc: [
 		"Immersive Aircraft: casco, hélice y velas."
 	]
@@ -653,6 +1218,10 @@
 		"Immersive Melodies: clic derecho para elegir una canción y tocarla. Hay piano, flauta, trompeta y muchos más."
 	]
 	quest.80CDF1CAF5A97EBB.title: "Un instrumento"
+	quest.8137568D826A5E6E.quest_desc: [
+		"Create Track Map: abre el mapa web de vuestras líneas de tren. Marca la misión cuando tengáis dos estaciones unidas."
+	]
+	quest.8137568D826A5E6E.title: "Mapa de trenes"
 	quest.813BBE4BDB629C0B.quest_desc: [
 		"Etched: graba música en discos en blanco y ponles tu propia etiqueta."
 	]
@@ -666,15 +1235,26 @@
 		"La &ecanaleta inteligente&r baja objetos con filtro."
 	]
 	quest.818348E44D9B8D24.title: "Túneles y canaletas"
+	quest.8256FD20DF86750C.quest_desc: [
+		"Monta un taladro o una cosechadora encima de vagonetas y deja que recorran la mina solas."
+	]
+	quest.8256FD20DF86750C.title: "Vagonetas con máquinas"
 	quest.825D09B8CEBAF1F1.quest_desc: [
 		"Lento y seguro, ideal para empezar."
 	]
 	quest.825D09B8CEBAF1F1.title: "Dirigible"
+	quest.853FC83D39C98403.quest_desc: [
+		"El ostrum de Marte (en sus cuevas) hace el cohete de nivel 3, que llega a Venus y Mercurio."
+	]
 	quest.853FC83D39C98403.title: "Ostrum"
 	quest.8587F42BA62760C0.quest_desc: [
 		"Doble salto."
 	]
 	quest.8587F42BA62760C0.title: "Nube en una botella"
+	quest.86727253089D7BE8.quest_desc: [
+		"Moog's Voyager: islas en el cielo."
+	]
+	quest.86727253089D7BE8.title: "Islas flotantes"
 	quest.8680633A32C0ED5E.quest_desc: [
 		"Lleva cofres."
 	]
@@ -692,12 +1272,23 @@
 		"Las &epiedras compartidas&r del mismo color se conectan entre sí: poned una en casa de cada uno."
 	]
 	quest.890DD2C94A2B2D80.title: "Teletransporte"
+	quest.89850F2DCE1777B4.quest_desc: [
+		"Para reaparecer en el Nether. Cárgala con piedra luminosa."
+	]
+	quest.89850F2DCE1777B4.title: "Ancla de reaparición"
 	quest.89EF16D6B2215A30.quest_desc: [
 		"Longwings tiene muchísimas especies de mariposas y polillas. El libro explica cada una."
 	]
 	quest.89EF16D6B2215A30.title: "Mariposario"
+	quest.8A430AAB4457E09D.quest_desc: [
+		"Mezcla cuarzo del Nether con redstone. Pulido con papel de lija sirve para los tubos de electrones."
+		"&6Siguiente paso:&r con cuarzo rosa y cobre llegas al &elatón&r."
+	]
+	quest.8A430AAB4457E09D.title: "Cuarzo rosa"
 	quest.8A5623A535D4FA4D.quest_desc: [
 		"Recetas grandes sin tocar la mesa."
+		""
+		"Pon los fabricantes en cuadrícula con la forma de la receta y conéctalos con flechas (llave inglesa). Sirven para recetas de hasta 9×9."
 	]
 	quest.8A5623A535D4FA4D.title: "Fabricación automática"
 	quest.8AC52EDBD7391427.quest_desc: [
@@ -705,16 +1296,37 @@
 		"Con JEI, pulsa el &e+&r de una receta para rellenarla sola."
 	]
 	quest.8AC52EDBD7391427.title: "Terminal de fabricación"
+	quest.8AFDE16ADD4CE3CD.quest_desc: [
+		"El cohete de nivel 2 llega a Marte. Llevad muchísimo combustible."
+	]
 	quest.8AFDE16ADD4CE3CD.title: "Cohete T2"
+	quest.8B5B7D927D4315BB.quest_desc: [
+		"Están muy abajo, cerca de la capa -58. Las cuevas profundas de Terralith (cavernas de tufo, térmicas…) son un buen sitio para buscar."
+		"&6Por qué importa:&r con diamantes haces la mesa de encantar y, más adelante, las piezas de la NASA."
+	]
+	quest.8B5B7D927D4315BB.quest_subtitle: "Capa -58"
+	quest.8B5B7D927D4315BB.title: "¡Diamantes!"
+	quest.8B5E15F924A32BBD.quest_desc: [
+		"Un rodamiento de molino con velas da energía gratis sin agua. Cuantas más velas, más fuerza."
+	]
+	quest.8B5E15F924A32BBD.title: "Molino de viento"
 	quest.8CF14EABC3E33807.quest_desc: [
 		"Mientras gire, mantiene la zona cargada: las fábricas siguen trabajando aunque estéis lejos."
 	]
 	quest.8CF14EABC3E33807.title: "Cargador de chunks"
 	quest.8DEE5B9806CC838B.quest_desc: [
 		"El bloque de construcción de las máquinas de andesita."
+		""
+		"Aplica aleación de andesita a madera descortezada con clic derecho. Hace falta mucha: automatízalo con un desplegador."
 	]
 	quest.8DEE5B9806CC838B.title: "Carcasa de andesita"
+	quest.8E2C4EA9B728D564.quest_desc: [
+		"Create: el chocolate líquido sale del mezclador (cacao + leche + azúcar). El té de los constructores da prisa."
+	]
 	quest.8E2C4EA9B728D564.title: "Chocolate de Create"
+	quest.8FCC4385A19185EC.quest_desc: [
+		"El cohete de nivel 4 viaja a otro sistema solar: Glacio."
+	]
 	quest.8FCC4385A19185EC.title: "Cohete T4"
 	quest.90332F12F3613D8B.quest_desc: [
 		"Friends & Foes: sirve para pociones que te dejan alcanzar más lejos."
@@ -724,6 +1336,10 @@
 		"Un casco que hace también de gafas de Create."
 	]
 	quest.905360A7C2F9578F.title: "Cascos con gafas"
+	quest.91AD414227522544.quest_desc: [
+		"En el Otro Lado: un bosque que repite cada sonido."
+	]
+	quest.91AD414227522544.title: "Bosque del eco"
 	quest.91F93B836E4B6850.quest_desc: [
 		"La brújula de la naturaleza busca biomas; la del explorador, estructuras. Con ellas cumpliréis este capítulo."
 	]
@@ -741,6 +1357,10 @@
 		"También hay versiones para fluidos y energía."
 	]
 	quest.92B742AC1CC2831B.title: "Transmisión por el End"
+	quest.933F9576E25931D6.quest_desc: [
+		"Una fortaleza de piedra negra sobre la lava."
+	]
+	quest.933F9576E25931D6.title: "Torreón del Nether"
 	quest.93CDF528B827FF85.quest_desc: [
 		"Quema las espinas que bloquean el castillo final. ¡Bosque completado!"
 	]
@@ -758,8 +1378,15 @@
 		"El mapa mágico enseña los biomas y dónde está cada jefe. Las zonas bloqueadas te hacen daño hasta que derrotes al jefe anterior."
 	]
 	quest.959CC988181B9F7A.title: "Mapa mágico"
+	quest.95AF1BB3145A232C.quest_desc: [
+		"YUNG's Better Dungeons: catacumbas enteras en vez de una sala con un generador."
+	]
+	quest.95AF1BB3145A232C.title: "Mazmorra de esqueletos"
 	quest.95D4BBF4775CEA23.quest_desc: [
 		"Guisos que llenan mucho más que la comida normal."
+		""
+		"La olla va sobre un fuego o un fogón. Mete ingredientes y un cuenco y espera."
+		"&6Efecto Nutrición y Confort:&r los platos grandes dan regeneración y te curan solos. En las mazmorras se nota."
 	]
 	quest.95D4BBF4775CEA23.title: "La olla"
 	quest.964C8FA49F8FB43B.quest_desc: [
@@ -770,6 +1397,10 @@
 		"Aire caliente para flotar."
 	]
 	quest.971AEF1CAA1BD06E.title: "Envoltura"
+	quest.975770E24D2648AE.quest_desc: [
+		"Llena de illagers. Llevad buena armadura."
+	]
+	quest.975770E24D2648AE.title: "Mansión de los illagers"
 	quest.986227ABF0DF5876.quest_desc: [
 		"Pégale y verás cuánto daño haces. Perfecto para probar armas y encantamientos."
 	]
@@ -778,34 +1409,70 @@
 		"Critters & Companions: algunos de sus bichos la sueltan."
 	]
 	quest.98FE61557726F621.title: "Seda"
+	quest.9934893AB760C632.quest_desc: [
+		"La plantilla de mejora sale de los bastiones. Con ella y un lingote mejoras el diamante a netherita en la mesa de herrería."
+	]
+	quest.9934893AB760C632.quest_subtitle: "El mejor material del juego"
+	quest.9934893AB760C632.title: "Netherita"
 	quest.99C95DCD08836322.quest_desc: [
 		"Whimsy Deco: gnomos, gatos de la suerte, patitos de goma y peluches."
 	]
 	quest.99C95DCD08836322.title: "Caprichos"
 	quest.9A5D1E527650D39D.quest_desc: [
 		"Mover objetos sin tocarlos."
+		""
+		"Une dos ejes con un conector de cinta. La cinta mueve objetos, mobs y jugadores."
+		"El depósito es una mesa donde dejar objetos para que una máquina los procese encima."
 	]
 	quest.9A5D1E527650D39D.title: "Cintas y depósitos"
 	quest.9ABA6E8741A0938B.quest_desc: [
 		"Derrota al Slider."
+		""
+		"La mazmorra de bronce está dentro de las islas grandes. El Slider es un bloque que se desliza: solo le hace daño un pico."
 	]
 	quest.9ABA6E8741A0938B.title: "Mazmorra de bronce"
 	quest.9BA8C539608CDF41.quest_desc: [
 		"Lleva la corriente lejos."
+		""
+		"Usa el carrete de cobre entre dos conectores para tender un cable. Los conectores van sobre las máquinas eléctricas."
 	]
 	quest.9BA8C539608CDF41.title: "Cables"
+	quest.9BBF79D617C876A2.quest_desc: [
+		"Carga y descarga objetos o fluidos de un tren o artefacto que se detiene delante. Así se hacen trenes de mercancías."
+	]
+	quest.9BBF79D617C876A2.title: "Interfaz portátil"
 	quest.9C28F0B5AF267E4C.quest_desc: [
 		"Paquetes que viajan por cadenas aéreas."
 	]
 	quest.9C28F0B5AF267E4C.title: "Transportador de cadena"
+	quest.9C2F68D5DB1780D0.quest_desc: [
+		"Una rana mecánica que coge y lanza paquetes desde las cadenas transportadoras. Adorable y muy útil."
+	]
+	quest.9C2F68D5DB1780D0.title: "Puerto rana"
+	quest.9C7C14B885E24698.quest_desc: [
+		"Galosphere: un templo escondido en las cuevas de sal rosa."
+	]
+	quest.9C7C14B885E24698.title: "Santuario de sal rosa"
 	quest.9CAD6244D45329E9.quest_desc: [
 		"Cualquier cama sirve: haz una roja para marcar la misión."
+		""
+		"Dormir salta la noche, y con &eSeamless Sleep&r el cambio es suave. Si dormís los dos a la vez, mejor."
+		"La cama también marca dónde reaparecéis. Con &eComforts&r tenéis sacos de dormir para viajes largos."
 	]
 	quest.9CAD6244D45329E9.title: "Un sitio donde dormir"
+	quest.9E62898192EA529D.quest_desc: [
+		"YUNG's Better Nether Fortresses: fortalezas gigantes con salas, puentes y tesoros."
+	]
+	quest.9E62898192EA529D.title: "Fortaleza mejorada"
 	quest.9F04A5D8C987D830.quest_desc: [
 		"ParCool: rodar, escalar paredes, correr por ellas y saltar más lejos. El libro explica todos los movimientos y sus teclas."
 	]
 	quest.9F04A5D8C987D830.title: "Parkour"
+	quest.A083FEFBC3C1E901.quest_desc: [
+		"El cohete de nivel 1 llega a la Luna. Súbete, pulsa espacio para despegar y elige destino en el menú."
+		""
+		"Llevad comida, el traje lleno de aire y bloques para construir una base."
+	]
 	quest.A083FEFBC3C1E901.title: "Cohete T1"
 	quest.A1589DBFC3B41B9A.quest_desc: [
 		"Si ya usas los paquetes de Create (capítulo de logística), el &eregistro portátil&r te deja pedir objetos desde cualquier sitio."
@@ -817,23 +1484,51 @@
 		"&6Cómo funciona:&r el horno de coque convierte carbón en &ecoque&r (mejor combustible) y suelta creosota líquida."
 	]
 	quest.A26CC8851C4EC38D.title: "Horno de coque"
+	quest.A2DEAEA95FF270FC.quest_desc: [
+		"Ruinas de una máquina antigua. Cuidado con lo que despiertas."
+	]
+	quest.A2DEAEA95FF270FC.title: "Reactor del Nether"
 	quest.A2FBD10AED160ED8.quest_desc: [
 		"Rotación → electricidad (Crafts & Additions)."
+		""
+		"Crafts & Additions convierte la rotación de Create en energía (FE). Pon el alternador en un eje rápido."
 	]
 	quest.A2FBD10AED160ED8.title: "Alternador"
+	quest.A374B6709E0E2FDB.quest_desc: [
+		"Miles de luciérnagas en la oscuridad."
+	]
+	quest.A374B6709E0E2FDB.title: "Bosque de luciérnagas"
 	quest.A393E918E47EFB22.quest_desc: [
 		"Por si os caéis de una isla. Se abren solos."
 	]
 	quest.A393E918E47EFB22.title: "Paracaídas"
 	quest.A4CB901E2445C8A2.quest_desc: [
 		"Busca zinc bajo tierra o con el excavador de vetas."
+		""
+		"El zinc está en vetas a media profundidad. También puedes sacarlo lavando grava triturada con el ventilador."
 	]
 	quest.A4CB901E2445C8A2.title: "Zinc"
+	quest.A5B821EED27F3030.quest_desc: [
+		"Romped primero los cristales de las torres (algunos están en jaulas: subid o disparad con arco)."
+		"Cuando baje al centro, atacad la cabeza. Llevad cubos de agua para frenar las caídas."
+		""
+		"&6Siguiente paso:&r el capítulo &e🌌 El End a fondo&r."
+	]
+	quest.A5B821EED27F3030.quest_subtitle: "El jefe final de siempre"
 	quest.A5B821EED27F3030.title: "El Dragón"
 	quest.A5FB453186311AAC.quest_desc: [
 		"Twigs añade guijarros, ramitas y piedras nuevas; Clayworks, ladrillos y terracota con horno propio."
 	]
 	quest.A5FB453186311AAC.title: "Piedra y ladrillos"
+	quest.A7A5BA6685790D6C.quest_desc: [
+		"Deltas volcánicos, el valle que llora y el bosque invertido. El Nether nunca había sido tan bonito."
+	]
+	quest.A7A5BA6685790D6C.title: "Biomas de Incendium"
+	quest.A7C67049FED43716.quest_desc: [
+		"&6Cómo funciona:&r los bloques pegados al rodamiento giran con él. Une el conjunto con &epegamento&r (selecciona un área con él)."
+		"Así se hacen norias, molinos, puertas giratorias y relojes gigantes."
+	]
+	quest.A7C67049FED43716.title: "Rodamiento mecánico"
 	quest.A8DA05F322E5CF1F.quest_desc: [
 		"Lánzalo como un ojo del End: te lleva a las estructuras de la dimensión."
 	]
@@ -842,12 +1537,23 @@
 		"Respira y nada más rápido bajo el agua."
 	]
 	quest.A986B6F70AC31976.title: "Tubo de buceo"
+	quest.A9898C2FDF34E6F3.quest_desc: [
+		"Si tenéis más de un tren en la misma vía, las señales evitan choques: dividen la vía en tramos y solo entra un tren por tramo."
+		"Pon una en cada entrada de estación y en cada cruce."
+	]
+	quest.A9898C2FDF34E6F3.title: "Señales"
+	quest.A9E21151C59882E2.quest_desc: [
+		"La tubería inteligente solo deja pasar el fluido del filtro; la válvula corta el paso con una señal de rotación."
+	]
+	quest.A9E21151C59882E2.title: "Control de flujo"
 	quest.AA45EA2EB24FD448.quest_desc: [
 		"Hay tres en cada monumento oceánico. Lleva poción de respirar bajo el agua."
 	]
 	quest.AA45EA2EB24FD448.title: "Guardián anciano"
 	quest.AA59825F5622C5B8.quest_desc: [
 		"Combustible nuclear."
+		""
+		"El torio aparece a mucha profundidad. Es radiactivo: no lo lleves encima mucho tiempo."
 	]
 	quest.AA59825F5622C5B8.title: "Torio"
 	quest.AAE6A3D12A3327BA.quest_desc: [
@@ -862,9 +1568,14 @@
 		"Ayudan a agarrarse a los bordes."
 	]
 	quest.AB6869976451F080.title: "Equipo de traceur"
+	quest.ABCC064663FC8B33.quest_desc: [
+		"Marte tiene tormentas de polvo, rapaces y un templo antiguo. El ostrum está en las cuevas."
+	]
 	quest.ABCC064663FC8B33.title: "Marte"
 	quest.AC2C6913B5D10173.quest_desc: [
 		"Guarda la energía."
+		""
+		"Los acumuladores modulares se unen como los depósitos. Guardan energía para la noche o para picos de consumo."
 	]
 	quest.AC2C6913B5D10173.title: "Acumulador"
 	quest.AC68715FE03005E9.quest_desc: [
@@ -893,10 +1604,27 @@
 		"&6Truco:&r un comparador pegado al almacén te dice lo lleno que está."
 	]
 	quest.ADACB878F9FA44D4.title: "Almacenes de Create"
+	quest.ADB710DFD4CBE34B.quest_desc: [
+		"Mejor de día."
+	]
+	quest.ADB710DFD4CBE34B.title: "Cementerio"
 	quest.AE1A50CEC6177D55.quest_desc: [
 		"Junta cabeza y cuerpo de un fósil para montarlo. Algunos dan efectos cerca."
 	]
 	quest.AE1A50CEC6177D55.title: "Fósiles"
+	quest.AE3D8AEB9A029740.quest_desc: [
+		"Con Farmer's Delight la comida rinde mucho más, pero al principio la carne asada basta."
+		"El cubo sirve para el agua de los cultivos, para apagar lava y para leche."
+	]
+	quest.AE3D8AEB9A029740.title: "Despensa"
+	quest.AE8AE902758281A3.quest_desc: [
+		"Dispara cualquier cultivo. Alimentado con el aire del tanque. Muy serio."
+	]
+	quest.AE8AE902758281A3.title: "Cañón de patatas"
+	quest.AED6B496321AC312.quest_desc: [
+		"Catapulta objetos (o personas) a un punto exacto. Pruébalo con cuidado."
+	]
+	quest.AED6B496321AC312.title: "Lanzador"
 	quest.AEE0032A072B3514.quest_desc: [
 		"Immersive Furniture: diseña tus propios muebles pieza a pieza."
 	]
@@ -905,19 +1633,34 @@
 		"Coloca un bloque al azar de tu barra rápida. Perfecta para suelos y caminos con textura variada."
 	]
 	quest.AFBF0F012C6FEF1B.title: "Llana mecánica"
+	quest.AFC4E3BC934904FB.quest_desc: [
+		"Con All Stacks Infinite cabe muchísimo en cada caja."
+	]
+	quest.AFC4E3BC934904FB.title: "Caja de shulker"
 	quest.AFE316F65D55B273.quest_desc: [
 		"Create: Factory."
 	]
 	quest.AFE316F65D55B273.title: "Gofres"
+	quest.B032A5133C67F4A9.quest_desc: [
+		"Regions Unexplored: flores rosas y blancas por todas partes."
+	]
+	quest.B032A5133C67F4A9.title: "Bosque de magnolias"
 	quest.B092832C529D6300.quest_desc: [
 		"Como el almacén de Create, pero vertical."
 	]
 	quest.B092832C529D6300.title: "Silo de objetos"
+	quest.B0C1B81AD53A5321.quest_desc: [
+		"El cañón se monta pieza a pieza sobre la montura: recámara al final, cañones delante. Más tubos = más alcance."
+	]
 	quest.B0C1B81AD53A5321.title: "Cañón"
 	quest.B130D8C4EB79C132.quest_desc: [
 		"My Nether's Delight: fogón del Nether y comida picante con carne de hoglin."
 	]
 	quest.B130D8C4EB79C132.title: "Cocina del Nether"
+	quest.B1998C101C42C5F9.quest_desc: [
+		"Un volcán dormido. O eso parece."
+	]
+	quest.B1998C101C42C5F9.title: "Cráter volcánico"
 	quest.B1C4F58B791E4364.quest_desc: [
 		"Te indica dónde hay yacimientos de crudo bajo tierra."
 	]
@@ -926,6 +1669,10 @@
 		"El primer gran rival de la dimensión."
 	]
 	quest.B2AC010D6D39B52F.title: "El Guardián de la puerta"
+	quest.B2C80BA06EF78A0E.quest_desc: [
+		"Enderman Overhaul: hay endermans distintos en cada bioma, algunos muy peligrosos. No los miréis a los ojos."
+	]
+	quest.B2C80BA06EF78A0E.title: "Perlas de ender"
 	quest.B395027043A1F88A.quest_desc: [
 		"Se hacen más fuertes cuanto más gastadas están."
 	]
@@ -934,22 +1681,37 @@
 		"Sube de nivel a tu perro."
 	]
 	quest.B453C4B917DEFA3E.title: "Súper premio"
+	quest.B4793A95D5F2334C.quest_desc: [
+		"Nature's Spirit: como un cuadro de Van Gogh."
+	]
+	quest.B4793A95D5F2334C.title: "Campos de cipreses"
 	quest.B580C7F94CEE0B56.quest_desc: [
 		"Ecologics: saca sirope de los arces."
 	]
 	quest.B580C7F94CEE0B56.title: "Tortitas con sirope"
 	quest.B660BD7DE55D3084.quest_desc: [
 		"🔒 Desbloquea: los rodamientos de hélice de Create Aeronautics (dirigibles)."
+		""
+		"Las gemas de zanita salen de la piedra sagrada del Aether con un pico de madera del cielo o mejor."
+		"&6Por qué es una llave:&r los rodamientos de hélice de los dirigibles de Create Aeronautics piden zanita."
 	]
+	quest.B660BD7DE55D3084.quest_subtitle: "Llave de los dirigibles"
 	quest.B660BD7DE55D3084.title: "Zanita"
 	quest.B668776C81397B6C.quest_desc: [
 		"En el pantano de fuego."
+		""
+		"En el pantano de fuego. Tres cabezas que escupen fuego: llevad poción de resistencia al fuego y un arco potente."
 	]
 	quest.B668776C81397B6C.title: "La Hidra"
 	quest.B6E364EF664E4305.quest_desc: [
 		"Los dos materiales básicos del bosque. Con ellos se hacen herramientas y armaduras mucho mejores que el hierro."
 	]
 	quest.B6E364EF664E4305.title: "Hierro de madera y hoja de acero"
+	quest.B709DDE09DE95CAE.quest_desc: [
+		"El distribuidor de oxígeno llena de aire una sala cerrada: podréis quitaros el casco dentro de la base."
+		"Si hay un agujero en las paredes el oxígeno se escapa. El sensor avisa con redstone."
+	]
+	quest.B709DDE09DE95CAE.title: "Base con aire"
 	quest.B7759683C30F7DB6.quest_desc: [
 		"Los artefactos salen de cofres de mazmorras, de los mímicos y de la arqueología. Cada uno da un poder. ¿Los conseguís todos?"
 	]
@@ -962,6 +1724,10 @@
 		"En la cueva del Yeti. Con el pelo ártico de los yetis se hace una armadura contra el frío."
 	]
 	quest.B8118C078B064AA2.title: "El Yeti Alfa"
+	quest.B838D4E3D503144C.quest_desc: [
+		"Setas gigantes y luminosas bajo tierra."
+	]
+	quest.B838D4E3D503144C.title: "Cuevas de bioseta"
 	quest.B8430669BC2AE6D0.quest_desc: [
 		"Con las gafas puestas, mira una máquina para ver su velocidad y el estrés de la red."
 		"La llave inglesa gira bloques (clic derecho) y los recoge al instante (agachado + clic derecho)."
@@ -980,18 +1746,40 @@
 		"&6Truco:&r la mejora &eEverlasting&r hace que la mochila no se pierda nunca."
 	]
 	quest.B89CD537471D8CF0.title: "Mochila grande"
+	quest.B95B62ABA4F300D3.quest_desc: [
+		"En las ciudades del End. Dos caparazones y un cofre hacen una caja de shulker: guarda objetos y se lleva en el inventario."
+	]
+	quest.B95B62ABA4F300D3.title: "Caparazones de shulker"
 	quest.B9E62573EC0983F3.quest_desc: [
 		"Faros, andenes, escalones y fuelles para que los trenes parezcan de verdad."
 	]
 	quest.B9E62573EC0983F3.title: "Trenes bonitos"
+	quest.BAAF02911D403807.quest_desc: [
+		"Friends & Foes: aquí vive el illusioner, que crea copias de sí mismo."
+	]
+	quest.BAAF02911D403807.title: "Ciudadela de los illusioners"
+	quest.BB800DD89379FEA3.quest_desc: [
+		"Casas de piedra y patios con naranjos."
+	]
+	quest.BB800DD89379FEA3.title: "Aldea ibérica"
+	quest.BB8EE9EAD8B7FF0A.quest_desc: [
+		"Nova Structures: una fortaleza aislada en lo alto."
+	]
+	quest.BB8EE9EAD8B7FF0A.title: "Ciudadela solitaria"
 	quest.BC04263FDACF1604.quest_desc: [
 		"Incuba el huevo y cría tu propio moa: un pájaro que salta muchísimo y planea."
 	]
 	quest.BC04263FDACF1604.title: "Monta un moa"
 	quest.BCD8647B8C014597.quest_desc: [
 		"Create: New Age, energía más seria."
+		""
+		"Create: New Age tiene su propia energía: imanes que giran dentro de bobinas generan electricidad."
 	]
 	quest.BCD8647B8C014597.title: "Generadores New Age"
+	quest.BCFF77969E297C0F.quest_desc: [
+		"Pon los 12 ojos en el portal de la fortaleza y salta dentro. Una vez en el End no hay vuelta atrás hasta matar al dragón (o morir)."
+		"Llevad bloques, cubos de agua, arco y comida de sobra."
+	]
 	quest.BCFF77969E297C0F.title: "El End"
 	quest.BDC7748019341AD4.quest_desc: [
 		"Friends & Foes: pon una cabeza tallada sobre un bloque de cobre con un pararrayos. Pulsa botones por ti."
@@ -1005,6 +1793,13 @@
 		"MIMI: instrumentos que tocan archivos MIDI o un teclado MIDI real conectado al ordenador. El libro guía explica cómo."
 	]
 	quest.BE9221AB3E828108.title: "Instrumentos MIDI"
+	quest.BEF4BC5345049B44.quest_desc: [
+		"YUNG's Better Mineshafts: minas con vagonetas, puentes y estalactitas."
+	]
+	quest.BEF4BC5345049B44.title: "Mina abandonada"
+	quest.BEF85181C4CF1072.quest_desc: [
+		"El cohete se coloca sobre la plataforma de lanzamiento. Llénale el depósito con combustible antes de subir."
+	]
 	quest.BEF85181C4CF1072.title: "Plataforma de lanzamiento"
 	quest.BF1820D784C0D2B3.quest_desc: [
 		"El combustible del Aether: alimenta el altar, el congelador y las antorchas."
@@ -1014,7 +1809,14 @@
 		"El gran dirigible armado."
 	]
 	quest.BF646CCE033F7A3C.title: "Buque de guerra"
+	quest.C0470E43DA7336E6.quest_desc: [
+		"Tu perro dormirá ahí cuando le digas que se quede en casa, y reaparecerá en ella si muere."
+	]
 	quest.C0470E43DA7336E6.title: "Cama de perro"
+	quest.C0FD5D7C1E4A1928.quest_desc: [
+		"Un coche lunar para recorrer los planetas sin gastar oxígeno andando."
+	]
+	quest.C0FD5D7C1E4A1928.title: "Rover"
 	quest.C10A6DDEC196BE7E.quest_desc: [
 		"FramedBlocks: pon cualquier bloque dentro del marco para copiar su aspecto con otra forma."
 	]
@@ -1025,10 +1827,19 @@
 	quest.C125D5328649E733.title: "Brújula de jugadores"
 	quest.C1294475C9A14578.quest_desc: [
 		"Montaje secuenciado. 🔒 Desbloquea: el motor de los aviones de Immersive Aircraft y la mesa de la NASA (junto a un trofeo del Lich)."
+		""
+		"&6Cómo funciona:&r el mecanismo se hace por &emontaje secuenciado&r: una lámina de oro pasa por un desplegador varias veces (engranaje, engranaje grande, pepita de hierro) en una cinta en bucle."
+		"Mira la receta en JEI con &eR&r: enseña el orden exacto."
+		""
+		"&c¡Es la pieza más importante de la historia!&r Sin ella no hay aviones ni cohetes."
 	]
+	quest.C1294475C9A14578.quest_subtitle: "La pieza más importante de la historia"
 	quest.C1294475C9A14578.title: "Mecanismo de precisión"
 	quest.C1DAD7A709B1980D.quest_desc: [
 		"En su torre, tras la Naga."
+		""
+		"Sube su torre. El Lich tiene escudos que hay que romper primero y luego invoca copias: golpea al de verdad."
+		"El trofeo es una de las llaves del espacio: guardadlo en la base."
 	]
 	quest.C1DAD7A709B1980D.title: "El Lich"
 	quest.C22811E09DC5A51A.quest_desc: [
@@ -1037,20 +1848,41 @@
 	quest.C22811E09DC5A51A.title: "Cetro del Lich"
 	quest.C2B7C0327937C965.quest_desc: [
 		"Portal de glowstone encendido con agua."
+		""
+		"Haz un marco de piedra luminosa (como el del Nether) y vierte agua dentro. El Aether es un mundo de islas flotantes."
+		"&c¡Cuidado con caer!&r Por debajo de las islas no hay suelo: caes al mundo normal desde muy alto. Llevad paracaídas."
 	]
 	quest.C2B7C0327937C965.title: "El Aether"
+	quest.C3092BF31196CA74.quest_desc: [
+		"Muy abajo en el Nether (capa 15). Resisten las explosiones: las camas explotan en el Nether, úsalas para abrir paso."
+	]
+	quest.C3092BF31196CA74.title: "Escombros antiguos"
+	quest.C37B29C42291F05E.quest_desc: [
+		"En los pantanos. Los ribbits comercian y tocan música."
+	]
+	quest.C37B29C42291F05E.title: "Pueblo rana"
 	quest.C3A357DA924B154D.quest_desc: [
 		"Immersive Armors: cada armadura tiene un efecto especial. La de guerrero mejora el daño cuerpo a cuerpo."
 	]
 	quest.C3A357DA924B154D.title: "Armadura de guerrero"
+	quest.C41B9913C8E6DA17.quest_desc: [
+		"Paredes blancas y tejados de teja junto al mar."
+	]
+	quest.C41B9913C8E6DA17.title: "Aldea mediterránea"
 	quest.C4D7F89101800D33.quest_desc: [
 		"Electricidad → rotación, donde quieras."
+		""
+		"El motor eléctrico da rotación sin ruedas de agua ni vapor. Perfecto para fábricas en sitios raros (bajo tierra, en el aire)."
 	]
 	quest.C4D7F89101800D33.title: "Motor eléctrico"
 	quest.C525C773F25CED54.quest_desc: [
 		"El jefe del laberinto de los champiñones. Suelta un hacha enorme y comida."
 	]
 	quest.C525C773F25CED54.title: "Minoshroom"
+	quest.C562874072CE9B11.quest_desc: [
+		"Ruinas de una civilización antigua en el polvo rojo."
+	]
+	quest.C562874072CE9B11.title: "Templo marciano"
 	quest.C573633FE0038A3D.quest_desc: [
 		"Artifacts: accesorios mágicos (zapatillas veloces, guantes, amuletos…) escondidos en cofres de mazmorras. Cuidado con los cofres que muerden: son mímicos."
 	]
@@ -1063,10 +1895,20 @@
 		"MusicMaker: toca nota a nota o escribe tus canciones en partituras para que suenen solas."
 	]
 	quest.C61746F01B844BB5.title: "Partituras"
+	quest.C6A2081E6A34DFFC.quest_desc: [
+		"El enlace de pantalla lee un bloque (un depósito, un almacén, una estación) y escribe la información en un panel."
+		"Monta un cartel de llegadas de trenes o un contador de lo que hay en el almacén."
+	]
+	quest.C6A2081E6A34DFFC.title: "Pantallas"
 	quest.C6B5397FB2F85EB1.quest_desc: [
 		"Copia libros encantados, libros escritos y etiquetas usando experiencia líquida o tinta."
 	]
 	quest.C6B5397FB2F85EB1.title: "Impresora"
+	quest.C6CBDA2FE7EC9368.quest_desc: [
+		"Con Terralith, Biomes O' Plenty, Regions Unexplored, Nature's Spirit y Tectonic hay más de 300 biomas."
+		"La &ebrújula de la naturaleza&r los encuentra. Llevad camas, comida y waystones para volver."
+	]
+	quest.C6CBDA2FE7EC9368.title: "El gran viaje"
 	quest.C6DC6C43655F7D29.quest_desc: [
 		"Muchísima protección, pero vas más lento."
 	]
@@ -1081,6 +1923,9 @@
 	quest.C6F1123B879602D0.title: "Hámster"
 	quest.C71218CC351EDF46.quest_desc: [
 		"Tira un diamante a un charco rodeado de flores."
+		""
+		"Busca un charco de agua de 2×2 rodeado de flores y hierba, y tira un diamante dentro. Saltará un rayo y se abrirá el portal."
+		"El Bosque Crepuscular siempre es de noche. Llevad antorchas y armadura de hierro como mínimo."
 	]
 	quest.C71218CC351EDF46.title: "El Bosque Crepuscular"
 	quest.C71C28004C8CE738.quest_desc: [
@@ -1093,10 +1938,15 @@
 	quest.C85FFF17214C1AEC.title: "Peces del mundo"
 	quest.C8955BB428F1A43A.quest_desc: [
 		"End Remastered: el portal pide ojos especiales escondidos por el mundo. Usa la Brújula del Explorador."
+		""
+		"End Remastered cambia el portal: necesitas 12 ojos distintos repartidos por el mundo (en mazmorras, templos, el Nether, jefes…)."
+		"La brújula del explorador busca las estructuras donde están."
 	]
 	quest.C8955BB428F1A43A.title: "Ojos del End"
 	quest.C89FBAAF902F1D41.quest_desc: [
 		"Máquinas avanzadas."
+		""
+		"El tubo de electrones lleva cuarzo rosa pulido. Lo piden las máquinas de latón."
 	]
 	quest.C89FBAAF902F1D41.title: "Carcasa de latón"
 	quest.C9A293850D5128AF.quest_desc: [
@@ -1104,8 +1954,19 @@
 		"Los de &elatón&r tienen una ranura de filtro: clic derecho con un objeto o con un &efiltro&r para elegir qué pasa."
 	]
 	quest.C9A293850D5128AF.title: "Embudos y filtros de Create"
+	quest.CA40A7A2F597CBB0.quest_desc: [
+		"Colinas moradas bajo el viento."
+	]
+	quest.CA40A7A2F597CBB0.title: "Campos de brezo"
+	quest.CBA7D14180F1C779.quest_desc: [
+		"Recógelo con botellas mientras el dragón ataca. Sirve para pociones persistentes."
+	]
+	quest.CBA7D14180F1C779.title: "Aliento de dragón"
 	quest.CBB31DDAA8244953.quest_desc: [
 		"Busca un barco del End."
+		""
+		"Los barcos del End flotan junto a las ciudades del End, en las islas exteriores. Los élitros están en la proa."
+		"Con cohetes de fuegos artificiales volaréis por todo el mundo."
 	]
 	quest.CBB31DDAA8244953.title: "Élitros"
 	quest.CBCC12E0635C0665.quest_desc: [
@@ -1122,18 +1983,36 @@
 	quest.CE53812532E9AAAE.title: "Puertas de tren"
 	quest.CE57530850C64DA6.quest_desc: [
 		"🔒 Desbloquea: la carcasa del reactor nuclear de Create: New Age."
+		""
+		"&6Por qué es una llave:&r el reactor nuclear de Create: New Age pide eco reforzado. El Otro Lado es peligroso: id preparados."
 	]
+	quest.CE57530850C64DA6.quest_subtitle: "Llave del reactor"
 	quest.CE57530850C64DA6.title: "Fragmento de eco reforzado"
+	quest.CEE3476D5856488B.quest_desc: [
+		"Lo primero es poder bajar a las cuevas. Un pico de piedra y muchas antorchas."
+		""
+		"&6Truco:&r con &eVeinMiner&r (mantén la tecla de minar en vena, por defecto &e`&r) rompes una veta entera de un golpe."
+	]
+	quest.CEE3476D5856488B.title: "Edad de piedra"
 	quest.CEEA75EC64C3D6D5.quest_desc: [
 		"Lava, lavado, ahumado y soplado en masa."
+		""
+		"&6Cómo funciona:&r el ventilador sopla objetos a través de un bloque:"
+		"&e· Lava o fuego:&r cocina. &e· Agua:&r lava (grava en pepitas de hierro, por ejemplo). &e· Fuego de alma:&r ahuma."
+		"Ponlo delante de una cinta y procesas montones enteros."
 	]
 	quest.CEEA75EC64C3D6D5.title: "Ventilador"
 	quest.CF885664868F6C2E.quest_desc: [
 		"La base de todo Create. Hierro o zinc + andesita."
+		""
+		"El hierro y el zinc se mezclan con andesita en la mesa. Más tarde, el mezclador lo hace en cantidad."
+		"&6Por qué importa:&r casi todas las piezas básicas de Create (ejes, engranajes, cintas) piden aleación."
 	]
 	quest.CF885664868F6C2E.title: "Aleación de andesita"
 	quest.CFAE000B0D9CFB7F.quest_desc: [
 		"Mineral lunar para el cohete T2."
+		""
+		"El desh está en la Luna. Con él se hace el cohete de nivel 2 y el traje mejorado."
 	]
 	quest.CFAE000B0D9CFB7F.title: "Desh"
 	quest.D10559B232DAA7EC.quest_desc: [
@@ -1144,10 +2023,18 @@
 		"Construye y vuela un dirigible de Create. Marca la misión cuando lo consigas."
 	]
 	quest.D11D739553201836.title: "Tu propio dirigible"
+	quest.D19A8C15DA0BE7F1.quest_desc: [
+		"Glacio tiene su propia fauna. Su piel sirve para ropa de abrigo."
+	]
+	quest.D19A8C15DA0BE7F1.title: "Carnero glaciano"
 	quest.D1E0D4EB5B1EFB14.quest_desc: [
 		"Para un estanque japonés en el jardín."
 	]
 	quest.D1E0D4EB5B1EFB14.title: "Pez koi"
+	quest.D27D61FBED35F3D9.quest_desc: [
+		"Un mando con botones que envían señales a tus enlaces. Ideal para puertas, trenes y artefactos."
+	]
+	quest.D27D61FBED35F3D9.title: "Mando a distancia"
 	quest.D2D32B4429C746FB.quest_desc: [
 		"Sale de las fuentes termales. Las herramientas funden lo que rompen."
 	]
@@ -1156,6 +2043,9 @@
 		"Enderman Overhaul: cada bioma tiene su enderman. Algunos sueltan armas."
 	]
 	quest.D2E7EA3642EC900B.title: "Hoja corrupta"
+	quest.D30F94018FEB1DA7.quest_desc: [
+		"Ves en la oscuridad sin pociones. Ideal para minar."
+	]
 	quest.D30F94018FEB1DA7.title: "Gafas de visión nocturna"
 	quest.D32790713EAF0F0A.quest_desc: [
 		"&6Cómo funciona Create:&r nada usa electricidad al principio, todo funciona con &erotación&r."
@@ -1164,10 +2054,21 @@
 		"Dos engranajes pequeños juntos giran al revés. Uno pequeño con uno grande cambia la velocidad (RPM)."
 	]
 	quest.D32790713EAF0F0A.title: "Ejes y engranajes"
+	quest.D38C24A945CDBF8D.quest_desc: [
+		"Grietas de hielo azul. Abrigaos."
+	]
+	quest.D38C24A945CDBF8D.title: "Abismo glacial"
 	quest.D3B07DCC01CD49D1.quest_desc: [
 		"Pon los controles, monta el tren y conduce. Marca la misión cuando lo hayas hecho."
+		""
+		"Los controles van en la cabina. Con el tren montado, clic derecho en ellos y conduce con W/A/S/D."
+		"Para frenar: S. Los trenes necesitan dos bogies si quieres que vayan en los dos sentidos."
 	]
+	quest.D3B07DCC01CD49D1.quest_subtitle: "¡Todos al tren!"
 	quest.D3B07DCC01CD49D1.title: "Tu primer tren"
+	quest.D48C9500A9364F5D.quest_desc: [
+		"Pósters para decorar paredes: elige el dibujo en la mesa de artista."
+	]
 	quest.D48C9500A9364F5D.title: "Pósters"
 	quest.D4ECDFC520477F6D.quest_desc: [
 		"Costa de tiza sobre el mar."
@@ -1194,14 +2095,26 @@
 		"Busca conexiones entre estaciones y enseña horarios en pantallas, como un metro real."
 	]
 	quest.D765148F87D65947.title: "Navegador de trenes"
+	quest.D7B2477A652833D1.quest_desc: [
+		"Hierba y hojas de colores imposibles, como en las primeras versiones."
+	]
+	quest.D7B2477A652833D1.title: "Valle del origen"
 	quest.D8D387F848C5E1FD.quest_desc: [
 		"Cada uno con un instrumento distinto y la misma canción: un concierto a dúo. Marca la misión cuando lo hagáis."
 	]
 	quest.D8D387F848C5E1FD.title: "Tocad juntos"
+	quest.D912254FE42DA217.quest_desc: [
+		"Beautify: llena de plantas colgantes."
+	]
+	quest.D912254FE42DA217.title: "Casa del botánico"
 	quest.DAAE19E21B4A7B7F.quest_desc: [
 		"Las nutrias encuentran perlas en las almejas."
 	]
 	quest.DAAE19E21B4A7B7F.title: "Collar de perlas"
+	quest.DC042BDE98F7DE56.quest_desc: [
+		"Incendium: un templo enorme lleno de trampas y enemigos."
+	]
+	quest.DC042BDE98F7DE56.title: "Santuario"
 	quest.DC246F38118A5059.quest_desc: [
 		"Con All Stacks Infinite los montones son enormes, así que un simple cofre guarda muchísimo."
 		"Los barriles se abren aunque tengan un bloque encima: ideales para paredes de almacén."
@@ -1221,6 +2134,9 @@
 	quest.DC80199089A41DB1.title: "Pastel de pastor"
 	quest.DE62B3C75A05A0D9.quest_desc: [
 		"Monta el tren en la estación."
+		""
+		"Pon la estación junto a la vía, coloca un bogie (clic derecho en la vía con carcasa de vía) y construye el tren encima."
+		"Luego pulsa &eMontar&r en la estación."
 	]
 	quest.DE62B3C75A05A0D9.title: "Estación"
 	quest.DEC117D50FF4C3C8.quest_desc: [
@@ -1229,21 +2145,59 @@
 	quest.DEC117D50FF4C3C8.title: "Create: Dreams & Desires"
 	quest.DF19B1C7526DC1B4.quest_desc: [
 		"El planeta helado de otro sistema. ¡Fin de la historia principal!"
+		""
+		"&d¡Lo habéis conseguido!&r Desde una cabaña de madera hasta otro sistema estelar."
+		"Pero el pack sigue: quedan capítulos secundarios, opcionales, jefes por derrotar y un mundo enorme por explorar juntos."
 	]
+	quest.DF19B1C7526DC1B4.quest_subtitle: "Fin de la historia principal"
 	quest.DF19B1C7526DC1B4.title: "Glacio"
+	quest.DF5D41EADE291AFF.quest_desc: [
+		"Baja una manguera y vacía (o llena) un lago o un mar de lava entero. Fuente infinita si el lago es grande."
+	]
+	quest.DF5D41EADE291AFF.quest_subtitle: "Lagos enteros en un cubo"
+	quest.DF5D41EADE291AFF.title: "Polea de manguera"
 	quest.DFAC546F3446883A.quest_desc: [
 		"Create Stuff & Additions: el exoesqueleto da fuerza y el jetpack vuela con aire del tanque."
 	]
 	quest.DFAC546F3446883A.title: "Exoesqueleto y jetpack"
+	quest.DFAC6C836EF339EE.quest_desc: [
+		"En la Luna se salta muy alto. El normalizador devuelve la gravedad de la Tierra a la base."
+	]
+	quest.DFAC6C836EF339EE.title: "Gravedad normal"
 	quest.E0C5FEF9A59E7C66.quest_desc: [
 		"Bienvenidos a MineFactory. Este libro os guía de una cabaña a otros planetas."
+		""
+		"&6Cómo va este pack:&r empezáis con supervivencia normal, montáis una fábrica con Create, recorréis tres dimensiones de fantasía y termináis viajando a otros planetas."
+		"Cada capítulo de la historia desbloquea el siguiente. Los capítulos secundarios y opcionales se pueden hacer cuando queráis."
+		""
+		"&6Truco:&r abrid primero el capítulo &e📖 Cómo usar este libro&r."
 	]
+	quest.E0C5FEF9A59E7C66.quest_subtitle: "Bienvenidos a MineFactory"
 	quest.E0C5FEF9A59E7C66.title: "Lo primero"
+	quest.E0DF90C827470385.quest_desc: [
+		"La calorita de Venus hace el cohete definitivo."
+	]
 	quest.E0DF90C827470385.title: "Calorita"
+	quest.E15645FC2CA3C355.quest_desc: [
+		"Lo que queda de un castillo medieval."
+	]
+	quest.E15645FC2CA3C355.title: "Ruinas de castillo"
 	quest.E2C90B28ED357E70.quest_desc: [
 		"Hojas naranjas todo el año."
 	]
 	quest.E2C90B28ED357E70.title: "Bosque de arces otoñal"
+	quest.E3EA66D2FF335B4C.quest_desc: [
+		"Tras el dragón aparece un portal pequeño: lánzale una perla para llegar a las islas exteriores, donde crece el coro."
+	]
+	quest.E3EA66D2FF335B4C.title: "Islas exteriores"
+	quest.E4C11789170FA163.quest_desc: [
+		"Marte no está tan vacío como parece."
+	]
+	quest.E4C11789170FA163.title: "Rapaces marcianas"
+	quest.E567835AECD168D3.quest_desc: [
+		"Engancha y suelta vagones en marcha. Trenes que reparten vagones por las estaciones."
+	]
+	quest.E567835AECD168D3.title: "Acoplador"
 	quest.E5E058AA07573A87.quest_desc: [
 		"Exposure: fotos reales del mundo."
 	]
@@ -1252,10 +2206,17 @@
 		"Ribbits: en los pantanos viven ranas que comercian. La maraca es uno de sus tesoros."
 	]
 	quest.E606C5AC8ED1DA2A.title: "Pueblo de ranas"
+	quest.E6518EF1EBCD35E2.quest_desc: [
+		"Árboles altísimos entre la niebla."
+	]
+	quest.E6518EF1EBCD35E2.title: "Bosque nuboso"
 	quest.E69379D99281DBF8.quest_desc: [
 		"Immersive Paintings: pon en un cuadro cualquier imagen de tu ordenador."
 	]
 	quest.E69379D99281DBF8.title: "Cuadros propios"
+	quest.E6B4EBAAE05BA887.quest_desc: [
+		"Un barco de remos y vela: rápido aunque no haya viento."
+	]
 	quest.E6B4EBAAE05BA887.title: "Galera"
 	quest.E722F5C97C2E002C.quest_desc: [
 		"Llama a tu tren desde cualquier sitio."
@@ -1265,15 +2226,31 @@
 		"De la nafta sale plástico. Con él, circuitos para las máquinas más avanzadas."
 	]
 	quest.E7B428F01DA103B0.title: "Plástico y circuitos"
+	quest.E7B99AC2F2BA7E13.quest_desc: [
+		"El barco vikingo: rápido, bonito y con escudos en los costados."
+	]
 	quest.E7B99AC2F2BA7E13.title: "Drakkar"
 	quest.E851B51FB7A7F336.quest_desc: [
 		"Huele de maravilla."
 	]
 	quest.E851B51FB7A7F336.title: "Valle de lavanda"
+	quest.E8A661B11249E1C5.quest_desc: [
+		"Del dragón se aprovecha todo."
+	]
+	quest.E8A661B11249E1C5.title: "Banquete de dragón"
+	quest.E8CB9CE2C1FCE078.quest_desc: [
+		"El cobre es el material de los fluidos en Create. Aplica una lámina de cobre a la madera descortezada con clic derecho."
+		"Las máquinas de fluidos van sobre esta carcasa."
+	]
+	quest.E8CB9CE2C1FCE078.title: "Carcasa de cobre"
 	quest.E8CBA6475408CE21.quest_desc: [
 		"Naturalist y Longwings: cazad mariposas e insectos con red (no les hace daño)."
 	]
 	quest.E8CBA6475408CE21.title: "Redes"
+	quest.E93BB48200562CB3.quest_desc: [
+		"Da una señal de redstone cuando pasa un tren. Úsalo para pasos a nivel y barreras."
+	]
+	quest.E93BB48200562CB3.title: "Observador de vía"
 	quest.E963E912DBE743F6.quest_desc: [
 		"Herbal Brews: seca las hojas de té y prepara la tetera sobre un fuego. Cada infusión da un efecto distinto."
 	]
@@ -1282,20 +2259,41 @@
 		"Ocean's Delight: sushi de pez globo y sopa de guardián."
 	]
 	quest.EA600844717F8B9E.title: "Cocina del mar"
+	quest.EBA8EF23CC4B79B8.quest_desc: [
+		"YUNG's: un templo enorme con trampas y una tumba de faraón."
+	]
+	quest.EBA8EF23CC4B79B8.title: "Templo del desierto"
 	quest.EC22F39AFE746317.quest_desc: [
 		"Recoge agua, leche y los venenos del Aether."
 	]
 	quest.EC22F39AFE746317.title: "Cubo de madera del cielo"
+	quest.ECDE2A41095ECF50.quest_desc: [
+		"Los depósitos pegados se unen en uno más grande (también en altura). Mira el nivel con las gafas."
+	]
+	quest.ECDE2A41095ECF50.title: "Depósitos"
 	quest.EE0B21BBBFBD5EDB.quest_desc: [
 		"Mochila propulsada por aire."
 	]
 	quest.EE0B21BBBFBD5EDB.title: "Jetpack"
+	quest.EE19DDA22C5B65B0.quest_desc: [
+		"El hierro está en casi todo: herramientas, cubos, rieles y las primeras máquinas de Create."
+		"Con Terralith y Tectonic las montañas son enormes: los acantilados al descubierto están llenos de mineral."
+	]
+	quest.EE19DDA22C5B65B0.title: "Hierro"
 	quest.EE7E9C639F2D936E.quest_desc: [
 		"Genshin Instruments: lira, cítara y tambores que tocas con el teclado."
 	]
 	quest.EE7E9C639F2D936E.title: "Lira del viento"
+	quest.F002A73234294AC0.quest_desc: [
+		"Islas brillantes en el mar estrellado."
+	]
+	quest.F002A73234294AC0.title: "Islas solares"
 	quest.F0B5591F85213967.quest_desc: [
 		"Duplica el rendimiento del mineral."
+		""
+		"Dos ruedas trituradoras girando hacia dentro. Lo que cae entre ellas sale triturado."
+		"Mineral triturado + ventilador de agua = el doble (o más) de lingotes que fundirlo directamente."
+		"&6Siguiente paso:&r el capítulo &eCreate: Cobre y fluidos&r."
 	]
 	quest.F0B5591F85213967.title: "Ruedas trituradoras"
 	quest.F19AEA0C6A592B31.quest_desc: [
@@ -1316,8 +2314,17 @@
 	quest.F24D3E20F2C49A3D.title: "Fondue"
 	quest.F4B89F2BA9058F9E.quest_desc: [
 		"Muele minerales y cultivos."
+		""
+		"Pon el molino tocando un eje que gire y mete objetos por arriba (o con un embudo)."
+		"Muele mineral en bruto en mineral triturado (que da más lingotes), trigo en harina y flores en tinte."
 	]
 	quest.F4B89F2BA9058F9E.title: "Molino"
+	quest.F4C666A1CC42F7EA.quest_desc: [
+		"El mundo está lleno de construcciones: Towns and Towers, YUNG's, Structory, Moog's, Nova Structures, Dungeons and Taverns, When Dungeons Arise…"
+		"La &ebrújula del explorador&r las busca por nombre. Este capítulo es una lista para ir tachando de viaje."
+	]
+	quest.F4C666A1CC42F7EA.quest_subtitle: "Lista de viaje"
+	quest.F4C666A1CC42F7EA.title: "Buscador de ruinas"
 	quest.F548BB8900DBE00E.quest_desc: [
 		"Una torre hueca de ladrillo refractario con la salida abajo."
 		"Échale hierro y coque por arriba y saldrá &eacero fundido&r. Mira la animación con &eW&r en JEI para ver la forma exacta."
@@ -1334,10 +2341,18 @@
 		"Joy of Painting: otra forma de pintar, mezclando colores en la paleta."
 	]
 	quest.F866F2CA0958DF48.title: "Lienzo de Xerca"
+	quest.F88B63582C85A1B9.quest_desc: [
+		"Empuja estructuras enteras en línea recta. El pórtico mueve cosas a lo largo de un eje: base de taladros y prensas móviles."
+	]
+	quest.F88B63582C85A1B9.title: "Pistón mecánico"
 	quest.FA56FAEECC1BFE99.quest_desc: [
 		"Suelta acero de gólem."
 	]
 	quest.FA56FAEECC1BFE99.title: "El Gólem de luz estelar"
+	quest.FA9722EF65AF884D.quest_desc: [
+		"Árboles gordos y enormes al atardecer."
+	]
+	quest.FA9722EF65AF884D.title: "Sabana de baobabs"
 	quest.FAA4A2A0BCCB4F57.quest_desc: [
 		"Tu primera fuente de energía. Ponla con agua corriendo por un lado."
 		""

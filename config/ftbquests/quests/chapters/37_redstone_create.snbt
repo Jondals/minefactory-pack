@@ -1,0 +1,125 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "37_redstone_create"
+	group: "57D60AC80CCDA179"
+	icon: { count: 1, id: "create:display_board" }
+	id: "FE8B3D06C0D05F68"
+	order_index: 29
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["079F447EF5399AF3"]
+			id: "230F2B7F88DE762F"
+			rewards: [
+				{ id: "516BA892DE53B20E", type: "xp", xp: 40 }
+			]
+			tasks: [
+				{ id: "7A754A30F019F737", item: { count: 1, id: "create:redstone_link" }, type: "item", count: 2L }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["230F2B7F88DE762F"]
+			id: "D27D61FBED35F3D9"
+			rewards: [
+				{ id: "9AF681CAC379DCB4", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "715BBFA2DCAC37B7", item: { count: 1, id: "create:linked_controller" }, type: "item" }
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["230F2B7F88DE762F"]
+			id: "0D7FE859AC6CB26F"
+			rewards: [
+				{ id: "B452CDB703AB0A05", type: "xp", xp: 30 }
+			]
+			tasks: [
+				{ id: "7F6D20B68604679F", item: { count: 1, id: "create:speedometer" }, type: "item" }
+				{ id: "5416D9D793388751", item: { count: 1, id: "create:stressometer" }, type: "item" }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["230F2B7F88DE762F"]
+			id: "64DC4934F6C9788F"
+			rewards: [
+				{ id: "4F2AE1A50FDB6670", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "9D1B1C67809B8307", item: { count: 1, id: "create:gearbox" }, type: "item" }
+				{ id: "7C63C8B2F6420F84", item: { count: 1, id: "create:sequenced_gearshift" }, type: "item" }
+				{ id: "D4252D130DA7E4C7", item: { count: 1, id: "create:rotation_speed_controller" }, type: "item" }
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["230F2B7F88DE762F"]
+			id: "C6A2081E6A34DFFC"
+			rewards: [
+				{ id: "8B336578255B3E22", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "14A3920CDFBA4D16", item: { count: 1, id: "create:display_link" }, type: "item" }
+				{ id: "81385295FACE21BA", item: { count: 1, id: "create:display_board" }, type: "item", count: 6L }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["230F2B7F88DE762F"]
+			id: "65755EBC2627732E"
+			rewards: [
+				{ id: "328B9556D80530C6", type: "xp", xp: 30 }
+			]
+			tasks: [
+				{ id: "CCF2B286B6EF60A8", item: { count: 1, id: "create:nixie_tube" }, type: "item", count: 4L }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["230F2B7F88DE762F"]
+			id: "4E24DFE564B6CF0B"
+			rewards: [
+				{ id: "0A7A407A54035339", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ id: "69BA4E0FEB0687E3", item: { count: 1, id: "create:pulse_extender" }, type: "item" }
+				{ id: "9A21C06C3EB2C9BB", item: { count: 1, id: "create:redstone_requester" }, type: "item" }
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["230F2B7F88DE762F"]
+			id: "0AE4A2369AB5D68B"
+			rewards: [
+				{ id: "6B6FC1C4D3DDAC0F", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "9F3C852A115201C5", item: { count: 1, id: "create:factory_gauge" }, type: "item", count: 2L }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["230F2B7F88DE762F"]
+			id: "9C2F68D5DB1780D0"
+			rewards: [
+				{ id: "2BB3A4B0E2388984", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "6F381B783463D349", item: { count: 1, id: "create:package_frogport" }, type: "item", count: 2L }
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+	]
+}

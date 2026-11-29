@@ -1,0 +1,136 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "41_end_fondo"
+	group: "57D60AC80CCDA179"
+	icon: { count: 1, id: "minecraft:shulker_shell" }
+	id: "07E7845D6B769E4E"
+	order_index: 33
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["BCFF77969E297C0F"]
+			id: "B2C80BA06EF78A0E"
+			rewards: [
+				{ id: "57DCC44E2C030943", type: "xp", xp: 60 }
+			]
+			tasks: [
+				{ entity: "minecraft:enderman", id: "A66599A64C4E6B15", type: "kill", value: 15L }
+				{ id: "5CA6A6F113F7B942", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item", count: 16L }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["B2C80BA06EF78A0E"]
+			id: "E3EA66D2FF335B4C"
+			rewards: [
+				{ id: "6C615F647BFEDE71", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "BC19F5F27BAF3C26", item: { count: 1, id: "minecraft:chorus_fruit" }, type: "item", count: 16L }
+				{ id: "433551F7A467DE97", item: { count: 1, id: "minecraft:popped_chorus_fruit" }, type: "item", count: 8L }
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["B2C80BA06EF78A0E"]
+			id: "B95B62ABA4F300D3"
+			rewards: [
+				{ id: "C997C8F9DD3A2173", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ entity: "minecraft:shulker", id: "24930B603719B83A", type: "kill", value: 4L }
+				{ id: "60293EE2C73ABA4A", item: { count: 1, id: "minecraft:shulker_shell" }, type: "item", count: 4L }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["B2C80BA06EF78A0E"]
+			id: "AFC4E3BC934904FB"
+			rewards: [
+				{ id: "30E0AE1A98834B84", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "9B4583BFE23F87E9", item: { count: 1, id: "minecraft:shulker_box" }, type: "item" }
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["B2C80BA06EF78A0E"]
+			id: "CBA7D14180F1C779"
+			rewards: [
+				{ id: "5584F58098921E61", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "754C93CDDFB420BB", item: { count: 1, id: "minecraft:dragon_breath" }, type: "item", count: 4L }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["B2C80BA06EF78A0E"]
+			id: "394DF0157A175DBB"
+			rewards: [
+				{ id: "4A1EC0D8C6D359DF", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3D45E0D89C9B4795", item: { count: 1, id: "minecraft:end_crystal" }, type: "item", count: 4L }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["B2C80BA06EF78A0E"]
+			id: "607368F98F0614C7"
+			rewards: [
+				{ id: "172104F225A6233E", type: "xp", xp: 200 }
+			]
+			tasks: [
+				{ id: "56E7073D51666BC7", structure: "nova_structures:end_castle", type: "structure" }
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["B2C80BA06EF78A0E"]
+			id: "434FDE9A7DD66A8A"
+			rewards: [
+				{ id: "C6D4BB0C79BE35AA", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "8E3916E9D7252ED1", structure: "nova_structures:end_lighthouse", type: "structure" }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["B2C80BA06EF78A0E"]
+			id: "76E45ABE5840A7F8"
+			rewards: [
+				{ id: "825C8C71B04C5E3F", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "5D46DBAB064F6BF2", item: { count: 1, id: "ends_delight:end_stove" }, type: "item" }
+				{ id: "D0736D263ACB245F", item: { count: 1, id: "ends_delight:grilled_shulker" }, type: "item" }
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["B2C80BA06EF78A0E"]
+			id: "E8A661B11249E1C5"
+			rewards: [
+				{ id: "213E0896173C45B5", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "13AFF0B1255AD9FC", item: { count: 1, id: "ends_delight:roasted_dragon_steak" }, type: "item" }
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+	]
+}

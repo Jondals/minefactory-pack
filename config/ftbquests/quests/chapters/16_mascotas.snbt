@@ -5,7 +5,7 @@
 	group: "B7062B72B144FAF5"
 	icon: { count: 1, id: "doggytalents:training_treat" }
 	id: "45DF6326436E4CB5"
-	order_index: 28
+	order_index: 37
 	quest_links: [ ]
 	quests: [
 		{

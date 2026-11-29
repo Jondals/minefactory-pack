@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "42_espacio_fondo"
+	group: "57D60AC80CCDA179"
+	icon: { count: 1, id: "ad_astra:tier_1_rover" }
+	id: "A10A2D63383958CF"
+	order_index: 34
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1A0606CD9FD77224"]
+			id: "64E6F5C0DC3C62D2"
+			rewards: [
+				{ id: "D779D7F883D9F4B2", type: "xp", xp: 200 }
+			]
+			tasks: [
+				{ dimension: "ad_astra:earth_orbit", id: "9C02F1062D8B223A", type: "dimension" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "B709DDE09DE95CAE"
+			rewards: [
+				{ id: "4E1A6AA2D33F9469", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "539B05BF577C0492", item: { count: 1, id: "ad_astra:oxygen_distributor" }, type: "item" }
+				{ id: "EC0E243338813502", item: { count: 1, id: "ad_astra:oxygen_sensor" }, type: "item" }
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "DFAC6C836EF339EE"
+			rewards: [
+				{ id: "A1BABC1BE3C08748", type: "xp", xp: 120 }
+			]
+			tasks: [
+				{ id: "50BA98CAED88841E", item: { count: 1, id: "ad_astra:gravity_normalizer" }, type: "item" }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "46607C5A7AC76288"
+			rewards: [
+				{ id: "43FCB8F1257A46CE", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "E299529BB949D13A", item: { count: 1, id: "ad_astra:solar_panel" }, type: "item", count: 4L }
+				{ id: "A79C9F752B878FEC", item: { count: 1, id: "ad_astra:coal_generator" }, type: "item" }
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "0DCE4FA3BD8377C4"
+			rewards: [
+				{ id: "79BDC3933810AA30", type: "xp", xp: 80 }
+			]
+			tasks: [
+				{ id: "B5A2083EA96791B0", item: { count: 1, id: "ad_astra:water_pump" }, type: "item" }
+				{ id: "761D8D05CB3A6878", item: { count: 1, id: "ad_astra:cryo_freezer" }, type: "item" }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "C0FD5D7C1E4A1928"
+			rewards: [
+				{ id: "C875C097F18D052A", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "14210EE8EAEF48F0", item: { count: 1, id: "ad_astra:tier_1_rover" }, type: "item" }
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "1B5CF4D00BFBE784"
+			rewards: [
+				{ id: "5DE9193434E06E53", type: "xp", xp: 300 }
+			]
+			tasks: [
+				{ id: "A6F55285F89BB5A9", item: { count: 1, id: "ad_astra:jet_suit" }, type: "item" }
+				{ id: "3A604F92F5A1910C", item: { count: 1, id: "ad_astra:jet_suit_helmet" }, type: "item" }
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "4B35A0A4300FAE0B"
+			rewards: [
+				{ id: "DAC56AD7C27306FA", type: "xp", xp: 150 }
+				{ count: 8, id: "8B40B2F6E1459FF0", item: { count: 1, id: "ad_astra:cheese" }, type: "item" }
+			]
+			tasks: [
+				{ id: "0886241F58EA0FEE", structure: "ad_astra:lunarian_village", type: "structure" }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "4D8A3CED5EB24E8C"
+			rewards: [
+				{ id: "2328246B39A2CA37", type: "xp", xp: 200 }
+			]
+			tasks: [
+				{ id: "2941A948F34D587D", structure: "ad_astra:moon_dungeon", type: "structure" }
+				{ entity: "ad_astra:corrupted_lunarian", id: "5B0D3E782C0783B6", type: "kill", value: 3L }
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "E4C11789170FA163"
+			rewards: [
+				{ id: "28D99467C7CF9DE6", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ entity: "ad_astra:martian_raptor", id: "69ED4CB8BC7F6A40", type: "kill", value: 3L }
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "C562874072CE9B11"
+			rewards: [
+				{ id: "26D40E6B701C33EC", type: "xp", xp: 200 }
+			]
+			tasks: [
+				{ id: "1DD9F49D19EE7A68", structure: "ad_astra:mars_temple", type: "structure" }
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "531D84C6BD655DE1"
+			rewards: [
+				{ id: "A842E71B8B52C61D", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "2340F55AB4499DD5", structure: "ad_astra:pygro_village", type: "structure" }
+				{ entity: "ad_astra:pygro_brute", id: "E586996D881C3A9D", type: "kill", value: 1L }
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "D19A8C15DA0BE7F1"
+			rewards: [
+				{ id: "B51BA1847401C9F3", type: "xp", xp: 200 }
+			]
+			tasks: [
+				{ entity: "ad_astra:glacian_ram", id: "2659D711C417375A", type: "kill", value: 1L }
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["64E6F5C0DC3C62D2"]
+			id: "3475668A12BF54A2"
+			rewards: [
+				{ id: "A920F857130976C1", type: "xp", xp: 500 }
+				{ count: 1, id: "A3EE14D71110E26B", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
+			]
+			tasks: [
+				{ biome: "ad_astra:lunar_wastelands", id: "E3CD8B2BEB05366C", type: "biome" }
+				{ biome: "ad_astra:martian_canyon_creek", id: "7F8EABC372317A8F", type: "biome" }
+				{ biome: "ad_astra:venus_wastelands", id: "221E56785E4303E1", type: "biome" }
+				{ biome: "ad_astra:glacio_ice_peaks", id: "8FBBBFB68B959FD2", type: "biome" }
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+	]
+}
