@@ -1017,7 +1017,7 @@ metafile = true
 
 [[files]]
 file = "mods/doggy-talents-next.pw.toml"
-hash = "cb089ebe57b35ccc103afadd5e313690fa418fc1e8e1c9f46aed2209e67b6123"
+hash = "e5f96210aaf5375b9d780cd1842cc5a7cf00ef331baa8d233bf65d33ce462a7d"
 metafile = true
 
 [[files]]
@@ -1127,7 +1127,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "e9660fc985eef7df76d990cf5eb9c8c8bfd455371734e14d558952aab7d632b0"
+hash = "adcd983ec0c4db18922364042bc96ba9db4d2b69abdf2f46b069be775a09ee22"
 metafile = true
 
 [[files]]
@@ -2062,7 +2062,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "44fbfa6f8f0cda4f628d2f1488b758f84b27a05bbfde836cdfe6b176eb4e6b81"
+hash = "8062a4b543571ca0ea341ca25b8e65da3ee447a125316ba8398e9539d41f578e"
 metafile = true
 
 [[files]]
