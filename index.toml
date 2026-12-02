@@ -427,7 +427,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "1062291befce9a396c939e253fdb27c0b801d618bf00d8f166c4b73970e5ab88"
+hash = "e76db58859101d54087221bef9606ec65c88ed637c6d04f66963672a72bf4132"
 metafile = true
 
 [[files]]
@@ -612,7 +612,7 @@ metafile = true
 
 [[files]]
 file = "mods/building-wands.pw.toml"
-hash = "fe008cd168c72cf8d7bc1672a27d208f398daae621b8db54fb8a2c47a75e63ee"
+hash = "653490bd6650c44078b28b0a60fe1eebe8e54f9e790271ad55a27dcc6ee0ce69"
 metafile = true
 
 [[files]]
@@ -937,7 +937,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "16d93c68a816d518f37de50ead67d7b9731b0ec8d4f83e4b26dc56f0af97f3b4"
+hash = "1eb81b032d31a3e8985cff247e8318dce7993883c32f6f2a37fe0011e16f4105"
 metafile = true
 
 [[files]]
@@ -1632,7 +1632,7 @@ metafile = true
 
 [[files]]
 file = "mods/matlib.pw.toml"
-hash = "4a759736bb405d7992b47d47430e31721dd5f3ab034bd8b70bf23805123882dd"
+hash = "abad2574c74fb6327ca0757ed839ca2522db145a430d6739a84ca9dc50cb4bd1"
 metafile = true
 
 [[files]]
@@ -1707,7 +1707,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "a8f6a3c7c64622a647812fcb6948f3e81202a8f6f2fe9bbd252f678df8c87cbc"
+hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
 metafile = true
 
 [[files]]
@@ -2217,12 +2217,12 @@ metafile = true
 
 [[files]]
 file = "mods/veinminer-client.pw.toml"
-hash = "8917fa65eb1a9112947e9472aad3fbde4e16a0422a572053c681c0f1bb258a21"
+hash = "1e5b0b3b4bd531b6528d71c3f15a51591ca79589d22d08567aec31cfa813e64e"
 metafile = true
 
 [[files]]
 file = "mods/veinminer.pw.toml"
-hash = "787f466d0c45149b76cca4c642820c4d1951211ae5d86a8fd358f0ad87f5176a"
+hash = "9fb268229d67cf4617f376ed5d0a516a7a97682736de8eb917d29d96080cdd93"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "MatLib"
-filename = "matlib-1.0.1+1.21-neoforge.jar"
+filename = "matlib-1.0.2+1.21-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gnefBeV1/versions/ikJ81lqY/matlib-1.0.1%2B1.21-neoforge.jar"
+url = "https://cdn.modrinth.com/data/gnefBeV1/versions/G9QXkNzx/matlib-1.0.2%2B1.21-neoforge.jar"
 hash-format = "sha512"
-hash = "b854acc9bafcf04d3573a563f8cb40731d5a803579091281ea787eca7c8a07838acd03c27a49ac4a9b0959c9f7e007f935a1d74fa6f990ca8c57a9302f0743ef"
+hash = "5ffc64a0731bd51bdac9854c7e508717647dd5127bd061057f9cf5acb6c01d3985b8a7689784b5fb0520a8e6db88161e2ba482c3ef11cf073f8bd03ff3048eb1"
 
 [update]
 [update.modrinth]
 mod-id = "gnefBeV1"
-version = "ikJ81lqY"
+version = "G9QXkNzx"
