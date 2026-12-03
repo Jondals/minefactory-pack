@@ -427,7 +427,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "e76db58859101d54087221bef9606ec65c88ed637c6d04f66963672a72bf4132"
+hash = "77a64771394392c291b5eca89943972f3e9d42c0f66c01fc755d07c7a1bbc5cd"
 metafile = true
 
 [[files]]
@@ -612,7 +612,7 @@ metafile = true
 
 [[files]]
 file = "mods/building-wands.pw.toml"
-hash = "653490bd6650c44078b28b0a60fe1eebe8e54f9e790271ad55a27dcc6ee0ce69"
+hash = "6b38ac18e6cfcb6d84119f1538d9ef0f58bffd695c6b3848f82e1cb2eff01f37"
 metafile = true
 
 [[files]]
@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-stuff-additions.pw.toml"
-hash = "2244c6c580c41f432e02bc82a6f78af0b1777de42400d1e5b702208376c56c6f"
+hash = "2c28a5659c4087f347294560056d3cf81a92e0392d183316f8a0b5e058a8bde8"
 metafile = true
 
 [[files]]
@@ -1477,7 +1477,7 @@ metafile = true
 
 [[files]]
 file = "mods/kiwi.pw.toml"
-hash = "84f4b09b7ef3ef75478cfa6d126951958444d612375c99b1c4e7e6bdbef28c1c"
+hash = "2dd4bc415aeb9298b8ac5561f5de0704780947d0aa4fb5fc18ef0fa31ba5c678"
 metafile = true
 
 [[files]]
@@ -1492,7 +1492,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-lang-forge.pw.toml"
-hash = "b7b3859d4fa0ada6ffe66bb64a880b903c85a89240de78b38583eb8b1268010c"
+hash = "49e2334e76ab31ce2ff73c79bd6354766f64463da63c62e7762c00af4b23507e"
 metafile = true
 
 [[files]]
@@ -2232,7 +2232,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "ca0b0a3fd570a7aeb5b8d3d0d1d4e704de2bded2d692bb1702f8c8c03aa612ab"
+hash = "88dbf65e800ac1fd6114d610ef38c005656846e8c0f48477ed42abb062a6e8c1"
 metafile = true
 
 [[files]]
@@ -2252,12 +2252,12 @@ metafile = true
 
 [[files]]
 file = "mods/watermedia-binaries.pw.toml"
-hash = "0d4f8c09c4064fd45a96bff6f032591eebcee7a72f1576a35e15adeabfebaa4c"
+hash = "594ae2b22d182de9938194e5566dc13ff590dd91abe5061fc0ff0b946cd6a29e"
 metafile = true
 
 [[files]]
 file = "mods/watermedia.pw.toml"
-hash = "30b5c0ac0a4d94d3b49c18537cf6753e2f93b34ec358f35e6307f2d2746d14f3"
+hash = "b9b478884d88d6d7b3075352e1be08346bdb4006733207e5b2bde598ac5cd432"
 metafile = true
 
 [[files]]
