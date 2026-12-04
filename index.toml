@@ -322,7 +322,7 @@ hash = "86e0a4d4cb825b39ed8ea4adf2640b5d55a061920c86f66feeb147ad5eb1e3d2"
 
 [[files]]
 file = "config/iris.properties"
-hash = "1720e896ee48c6e29e1b07eb1b487c0dccbe6a0bbff76a3356e167726d5053ae"
+hash = "128751793fe8b4fe9d5abf0cc9e20ec07bc3dc8089f77e90fb1f9ab6ff738803"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
@@ -1157,7 +1157,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "e0be0290332d12aa066c39ce5509bf9badc636c1b7272aee15d538bb7e90879f"
+hash = "0b15f42d5cd2a028556ee45edb26d2709d4dd1b6dd09e4fa485ef1fb967e5b86"
 metafile = true
 
 [[files]]
@@ -2232,7 +2232,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "88dbf65e800ac1fd6114d610ef38c005656846e8c0f48477ed42abb062a6e8c1"
+hash = "dd13669d249e3618292a99bb93ca6d2e8b8302d1d2ff8e3e23645e367837821a"
 metafile = true
 
 [[files]]
@@ -2828,10 +2828,10 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "0d32bfe86e50ee8f5533cf53f1f1a3597f34df2ae2408b120f96bc4bbc723706"
+hash = "80af4c44d04126210e622677a7f0331bb6fb17abda4be5fb7fe9561f3a0fe470"
 metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
-hash = "71ef38dd4b5a0a9b3dda3770150e94b849ba3160010d0d023511e6941aa79e3e"
+hash = "27654e2c28fc84bae0a3426d4cb5e08271f4f32f8682ab5a05ce896f763a51c3"
 metafile = true
