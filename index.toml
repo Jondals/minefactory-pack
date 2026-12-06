@@ -587,7 +587,7 @@ metafile = true
 
 [[files]]
 file = "mods/blueprint.pw.toml"
-hash = "932b1f0df544525e277b4f75fc47dc9c01d0481d773f026082f1cae5c4afdb69"
+hash = "62b4cae19a9ee5904d6ef541485d8e5eaa0b94f53c266d082566ae0fad2d1526"
 metafile = true
 
 [[files]]
@@ -1157,7 +1157,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "0b15f42d5cd2a028556ee45edb26d2709d4dd1b6dd09e4fa485ef1fb967e5b86"
+hash = "95ae500b2c4b7488f7dc9c87ac15fd7f9fc2d55aa4270400d233fb970d754940"
 metafile = true
 
 [[files]]
@@ -1322,12 +1322,12 @@ metafile = true
 
 [[files]]
 file = "mods/hybrid-api.pw.toml"
-hash = "d2a5dbd90b927d700febdfb08bd2ce5ef1ab5684fa1eee5ca2dc5e1a412f6551"
+hash = "d9dcb694d5b425170563796de784801f1614d6be410df4ca68f64c239024c496"
 metafile = true
 
 [[files]]
 file = "mods/hybrid-aquatic.pw.toml"
-hash = "af60f4cd6512a46528cc606f854354c6a261a79bdf2ced261b89b42905bbd7c0"
+hash = "faa2f12af4407fed7f995833ac3093447a3ae8c47e83499734f0b104fff1c169"
 metafile = true
 
 [[files]]
@@ -1377,7 +1377,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-melodies.pw.toml"
-hash = "39cd237dbf3da57a49ca7fd0db1a5a4ed65179e8a1c242677059fcdc721fa3db"
+hash = "6a8d9daa62ab01d48ba1db127e2fa9990a259965ec4bb4dd00efc01d5f21f277"
 metafile = true
 
 [[files]]
@@ -1657,7 +1657,7 @@ metafile = true
 
 [[files]]
 file = "mods/mes-moogs-end-structures.pw.toml"
-hash = "5191512f2f06987b3a76a474ee834e37f05be0f121d68c6b62166e608b35a754"
+hash = "a76f24ea52a105f075fa21a36fc17393dd9e9400354e1251f1114f608590f120"
 metafile = true
 
 [[files]]
@@ -1702,7 +1702,7 @@ metafile = true
 
 [[files]]
 file = "mods/moogs-voyager-structures.pw.toml"
-hash = "48f5f92618ff0a13d6c9bd4b848eb8dc53b1dc476217c75c78e450113fe59030"
+hash = "17f568e56f1038d84fe6e74de974f7ec178dec3c884b09cebb0e651366b88e28"
 metafile = true
 
 [[files]]
@@ -1737,7 +1737,7 @@ metafile = true
 
 [[files]]
 file = "mods/mss-moogs-soaring-structures.pw.toml"
-hash = "b586e5ca2f5e00e98e9090a83df6bd1f8ed59ba4eed153d1364b3de93d1db867"
+hash = "855c4a4536b4bf0ca681cec0110ed80e6ce5ee004c046c53b8e7e9a5610099e4"
 metafile = true
 
 [[files]]
@@ -2808,7 +2808,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/translations-for-sodium.pw.toml"
-hash = "a492b4d861f9afe4bfe6a38b13948c088ebca186fccb29809743eb12baa5be28"
+hash = "5d9cbd77eea9b94b1ad73cb4e498efeaf1119b1d523914f406f4fee761e36388"
 metafile = true
 
 [[files]]
