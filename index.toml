@@ -612,7 +612,7 @@ metafile = true
 
 [[files]]
 file = "mods/building-wands.pw.toml"
-hash = "6b38ac18e6cfcb6d84119f1538d9ef0f58bffd695c6b3848f82e1cb2eff01f37"
+hash = "f9fc907505361eb6f3ff71871aee66d94e81673b154b664cdd61c2660056533f"
 metafile = true
 
 [[files]]
@@ -1037,7 +1037,7 @@ metafile = true
 
 [[files]]
 file = "mods/drippy-loading-screen.pw.toml"
-hash = "d89b50af502aab4416e07fa8f92433a18fac11285fe1c39ebccea610dbfdd1e7"
+hash = "5b0e9216eec9e85d82fdf796629c41f74596ddd6ab94bf0296c7a53a73d761da"
 metafile = true
 
 [[files]]
@@ -1157,7 +1157,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "95ae500b2c4b7488f7dc9c87ac15fd7f9fc2d55aa4270400d233fb970d754940"
+hash = "08f360368a10ef17e78e1d7b6b931f58401e8996482a99a2234240906c4869fe"
 metafile = true
 
 [[files]]
@@ -1182,7 +1182,7 @@ metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "72f26d326ead793f8728f957a7b9976e59a66c4feb26feb6367d822ac50b3670"
+hash = "5b33f133558b601c773c701ee1d2f8b085ddfa63a95a6cb9f272cdf03956e1ac"
 metafile = true
 
 [[files]]
@@ -1237,7 +1237,7 @@ metafile = true
 
 [[files]]
 file = "mods/fragmentum.pw.toml"
-hash = "5d27f0ef493a2c5f9420fd06348aae78b91ec3bea04b61858de46c62214f6c83"
+hash = "54eed6cea4cc28e8859b7b4ed926b88cbf1e156e54af6936379712e5ef3222f9"
 metafile = true
 
 [[files]]
@@ -1707,7 +1707,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
+hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
 metafile = true
 
 [[files]]
@@ -2067,7 +2067,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "c3f830995508e4d3c6603c8a2eebe65c1578f5fa8b70856f7b6f436a8b68bb3a"
+hash = "a716161a4dd3d0a6818ad797f6f4e3ee3c4908a57bd87b31094654882aa4bb93"
 metafile = true
 
 [[files]]
@@ -2122,7 +2122,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "2c858567ef7b8f1f9cb8cb33917571d8027bc83b42e83ae38623a8f3af718e5f"
+hash = "93a4de9315a4bd5f342b66269db83901a24be69371c0a745bb9234726113cb3f"
 metafile = true
 
 [[files]]
@@ -2232,7 +2232,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "dd13669d249e3618292a99bb93ca6d2e8b8302d1d2ff8e3e23645e367837821a"
+hash = "971bc865a3dd7c97b14f3a1f412f1367545c41571a2ac48869dafae24d3b1e64"
 metafile = true
 
 [[files]]
