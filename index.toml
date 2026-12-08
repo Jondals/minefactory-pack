@@ -652,7 +652,7 @@ metafile = true
 
 [[files]]
 file = "mods/chunks-fade-in.pw.toml"
-hash = "f4ca8630201408ad2169da30d0e997eb17444a7ca64eb041e2ceda9db1027bf3"
+hash = "3d7db7f93b954924af06b144c65fcb97ee7ce986d9a9bfc1d7f78142156ad710"
 metafile = true
 
 [[files]]
@@ -1157,7 +1157,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "08f360368a10ef17e78e1d7b6b931f58401e8996482a99a2234240906c4869fe"
+hash = "7873d13d8d7c81e238af2ba9e4865ecf0d707f70d2841b35b44dcfdf536bf861"
 metafile = true
 
 [[files]]
@@ -1217,7 +1217,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgeendertech.pw.toml"
-hash = "ad7b0466acf240e263eafe74fc4331ddb5f38ac3aa333d4f3107c546ba478aaa"
+hash = "baed51f84f9bb105946b1902178a5d42df871daa28f03300b922bcc8ea3f2a46"
 metafile = true
 
 [[files]]
@@ -1262,12 +1262,12 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-library-forge.pw.toml"
-hash = "1c653566b0cea97e9282c23458a28b7de879e5fd226f5bb3455502adabfc839d"
+hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
 metafile = true
 
 [[files]]
 file = "mods/ftb-quests-forge.pw.toml"
-hash = "4c973a826e4e866c3fb4d1813ebdf649526af21a332a83856ae4a2fd57362283"
+hash = "4a0de0b2eaf965daa91fb996f9719d15aea6b0b4df5d515a35b80e7215f653b7"
 metafile = true
 
 [[files]]
@@ -1447,7 +1447,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
 
 [[files]]
@@ -1952,7 +1952,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "72b75c125aee339e96885264e722420b5741f5bedac10ca3fba210d71a3a3af4"
+hash = "4d8c05a4355a28c30aa2804bd4839b8795b51d0634572c33d20743786503502b"
 metafile = true
 
 [[files]]
@@ -2067,7 +2067,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "a716161a4dd3d0a6818ad797f6f4e3ee3c4908a57bd87b31094654882aa4bb93"
+hash = "fa2b7bc69a408d811767086dcb22d40fbaffba841e67749f243cd766a2db9ac4"
 metafile = true
 
 [[files]]
