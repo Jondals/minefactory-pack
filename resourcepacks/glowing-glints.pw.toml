@@ -3,11 +3,11 @@ filename = "Enchantment Outlines.zip"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/A32gwfe8/versions/RZESSQH8/Enchantment%20Outlines.zip"
+url = "https://cdn.modrinth.com/data/A32gwfe8/versions/OQyBZ2nD/Enchantment%20Outlines.zip"
 hash-format = "sha512"
-hash = "9f8983599e7408b137d9610721768c21a97e6848b46841dfc324631b51dd9761a9c5e3102937cf45a184c05d64a9a136f1d3f949d4a3565965acae1e4bafff50"
+hash = "793956ac85a48f83a0536f0bfbfab81331733642173055b82fe14fbb37689dfe898dabb6ee4aac719848c139d4df90424d4498358bc9a88bc0c65e14e171b251"
 
 [update]
 [update.modrinth]
 mod-id = "A32gwfe8"
-version = "RZESSQH8"
+version = "OQyBZ2nD"
