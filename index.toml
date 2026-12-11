@@ -682,7 +682,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "79364ca2266cc5b35ac30be5d4ed2b1c80fa91f8120170121c826eb6b33e13d6"
+hash = "f2980b1a2a921f8142bee98cda2768c7ab5743b25ef27d2d7c32ef85485a8d32"
 metafile = true
 
 [[files]]
@@ -1157,7 +1157,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "7873d13d8d7c81e238af2ba9e4865ecf0d707f70d2841b35b44dcfdf536bf861"
+hash = "041674b7b42be0e3dfed5759bd162a4ab1f4a2fa9a9216ef7057c459d856faa4"
 metafile = true
 
 [[files]]
@@ -1182,7 +1182,7 @@ metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "5b33f133558b601c773c701ee1d2f8b085ddfa63a95a6cb9f272cdf03956e1ac"
+hash = "dbb62ffcdfe6b30267d22bba9e758a3d5c3a429cc75df5bc4ec7d85af2205a37"
 metafile = true
 
 [[files]]
@@ -1707,7 +1707,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
+hash = "e76597d2a6e250298c0c377b8541926e12aef59bfe73a6d7b062ee9e5881c798"
 metafile = true
 
 [[files]]
@@ -2127,7 +2127,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
+hash = "0d1fb5a8044680c78b0a316698d6a237a3f60c2b195f4e9eb774c967d8ecef98"
 metafile = true
 
 [[files]]
