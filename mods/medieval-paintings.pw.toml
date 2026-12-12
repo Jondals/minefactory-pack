@@ -1,13 +1,13 @@
 name = "Medieval Paintings"
-filename = "medieval_paintings-1.21.1-7.0.jar"
+filename = "medieval_paintings-neoforge-1.21-1.21.4-7.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/mfHP09ru/versions/78AfZPK8/medieval_paintings-1.21.1-7.0.jar"
+url = "https://cdn.modrinth.com/data/mfHP09ru/versions/OAHnXINd/medieval_paintings-neoforge-1.21-1.21.4-7.1.jar"
 hash-format = "sha512"
-hash = "8715d48e3b9b5dc038f1618a4c706020089d38c36c4a09291481f5708f19e59fa72c45779a7abb3bcd686915762d3ebef9e34d117f11432803f55cdbd3be973b"
+hash = "47d8a64509bf6b7c74078c0af21f3dd400136c90f4fc06c953fdf21754bf83b4d636bf8fe16450e1a4e14611785ba7e4c5d6259f115fb394057534c4fd9337b4"
 
 [update]
 [update.modrinth]
 mod-id = "mfHP09ru"
-version = "78AfZPK8"
+version = "OAHnXINd"

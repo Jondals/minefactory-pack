@@ -1,12 +1,12 @@
 name = "MineFactory SpaceAge ft. Mimor <3"
 author = "MineFactory"
-version = "1.0.51"
+version = "1.0.52"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2c6b01e10460302af4bb2b96c3784d53f64b8ceb6b561c786a4e03890a88208c"
+hash = "0605864b6d9a7537732e553a5cd009741df00c8776bf83ea0c2b04e926c9c1d9"
 
 [versions]
 minecraft = "1.21.1"
