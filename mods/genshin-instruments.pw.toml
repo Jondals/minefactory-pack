@@ -1,13 +1,13 @@
 name = "Genshin Instruments"
-filename = "genshinstrument-neoforge-1.21-1.21.1-5.1.jar"
+filename = "genshinstrument-neoforge-1.21.1-5.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/UUD6Qkij/versions/SHCmhQf1/genshinstrument-neoforge-1.21-1.21.1-5.1.jar"
+url = "https://cdn.modrinth.com/data/UUD6Qkij/versions/qlQ50dIv/genshinstrument-neoforge-1.21.1-5.2.jar"
 hash-format = "sha512"
-hash = "d386d401d9683bef00cc383c677d1c6391b2dc34fed13650e0525b4f81dfefe1288d34e56b90d393f74195ba1a07621d39c3b9effd43cc3b00aeeb1586b25f9e"
+hash = "bb113111bce1cff3374f4088c316cd041cee0ccfb5440e06809fd44f35e0bcb15e84307651649e4e49862efe20e3e87c714a17599a6a9c795f61685c8e928ce1"
 
 [update]
 [update.modrinth]
 mod-id = "UUD6Qkij"
-version = "SHCmhQf1"
+version = "qlQ50dIv"

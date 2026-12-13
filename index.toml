@@ -682,7 +682,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "5ecab3df023a066302f62b2d25d5417a07a3a727d2b675b58274623d9e06b22d"
+hash = "d7e6ba08f546f1af45a43ccd5daa37a7c80313713fe6157018e9820813175b54"
 metafile = true
 
 [[files]]
@@ -1037,12 +1037,12 @@ metafile = true
 
 [[files]]
 file = "mods/drippy-loading-screen.pw.toml"
-hash = "5b0e9216eec9e85d82fdf796629c41f74596ddd6ab94bf0296c7a53a73d761da"
+hash = "cabd578fee6a82cd569a918c99ac7621ccb3a28fb75f8e29b3c12795f91356c5"
 metafile = true
 
 [[files]]
 file = "mods/dripsounds.pw.toml"
-hash = "206ca58e8978bb012e8469ea9813c64335984bc7ec93b88bc3f0d573f432ab9c"
+hash = "c37fe9b4c1acb033ef504782f83b7d6f3df5eb0ca566130360cc2bfd8873cb87"
 metafile = true
 
 [[files]]
@@ -1302,7 +1302,7 @@ metafile = true
 
 [[files]]
 file = "mods/genshin-instruments.pw.toml"
-hash = "28c19a93e0902ef190500d3c17f3893c6bfb9fa594f3e0dfcea2df03dc595d92"
+hash = "cd4cb39f26d16a3c4d5cc8b6c33ce0fc9365fefee08b7175198ba9673cfb1874"
 metafile = true
 
 [[files]]
@@ -1707,7 +1707,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "e76597d2a6e250298c0c377b8541926e12aef59bfe73a6d7b062ee9e5881c798"
+hash = "40ea8f866fbe03a1332a2afc05aab3a4ccbe9c818c18b7f563b23ad82b7b23ad"
 metafile = true
 
 [[files]]
@@ -1742,7 +1742,7 @@ metafile = true
 
 [[files]]
 file = "mods/music-maker-mod.pw.toml"
-hash = "44d329707f63910c8a1768e3e9dfa7d888b5c225bf3721058f19da8c59aa8c77"
+hash = "85b96066908baab7c7a5fddf299ee5c1c9859e5692c34cbae88594a9ac260a12"
 metafile = true
 
 [[files]]
@@ -2232,7 +2232,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "4699d6a6192460ce797feb111f3f665e889a532a22cc380888d9dafe99c67160"
+hash = "be12c33e62c21f92406f85f7d95bb6c200e8e6feb59774a906a1637a1c72bce5"
 metafile = true
 
 [[files]]
@@ -2808,7 +2808,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/translations-for-sodium.pw.toml"
-hash = "7e6b7108bc231026a8b79568d6fa9eadcc84ff2778eee9d359fcbadaa23791f7"
+hash = "178f71a65ddbd8c836050355e5c0411a660f19242502cfcb7c50d3f7f35b2d42"
 metafile = true
 
 [[files]]
