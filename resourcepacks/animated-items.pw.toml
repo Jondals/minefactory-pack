@@ -1,13 +1,13 @@
 name = "Animated Items"
-filename = "animated-items 1.21.x-26.3 - v1.6.3.zip"
+filename = "animated-items 1.21.x-26.4 - v1.7.1.zip"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/uBBepXuH/versions/OwMX7WV9/animated-items%201.21.x-26.3%20-%20v1.6.3.zip"
+url = "https://cdn.modrinth.com/data/uBBepXuH/versions/dTBLoIsL/animated-items%201.21.x-26.4%20-%20v1.7.1.zip"
 hash-format = "sha512"
-hash = "6fd0a227786e357a96a4d0d7098fa5bead7e562d0d44920d5193d21c64e8ebe90f4d902b11106d2e9ac040c6fb411c776d84129904754063355a1828f584d676"
+hash = "5d44e9aa67284d99c96342596ac1facf6310120263c5b1771858c598d7e464678c80e05f841217e1d476042e779cd6247af6dbc7cfad04643f49d89a2925c0f6"
 
 [update]
 [update.modrinth]
 mod-id = "uBBepXuH"
-version = "OwMX7WV9"
+version = "dTBLoIsL"

@@ -22,7 +22,7 @@ hash = "82fd0c7badab53a2803c5fbc766cc6ebd8af6d5d7aa8b8ecc1de9e81870bf31d"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "e5b98d5adea46dde06d31cce678ee7458044fd4de2b60233e24fb9dbd82323bf"
+hash = "6b2f7980a86d6ac90b3f10c7cf8a725f7e699c9ec22e9645820a52a4bd1f9281"
 
 [[files]]
 file = "config/drippyloadingscreen/customization/minefactory_loading.txt"
@@ -587,7 +587,7 @@ metafile = true
 
 [[files]]
 file = "mods/blueprint.pw.toml"
-hash = "e3f767a62b5b4985d712d682917aad466b2dc5eacfbd9e4151194eb68be304f9"
+hash = "0f0399c321e3f1859f3d0d08246af407bc48f2cfc24bf7a449f2a4d6c8efa5fa"
 metafile = true
 
 [[files]]
@@ -662,12 +662,12 @@ metafile = true
 
 [[files]]
 file = "mods/clayworks.pw.toml"
-hash = "171914c4eb938f32813bc9449ca5dc90210b33b5b389b4c9f2d718b4e34df2f1"
+hash = "b24e888c800d9124881ee840fba35db76a7cb08123bd17e6304b2bcc6ad61574"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
@@ -682,7 +682,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "d7e6ba08f546f1af45a43ccd5daa37a7c80313713fe6157018e9820813175b54"
+hash = "aa6f2fc762ead8db113ef926d57016c37cab4bfd2664be46ae57b87e965bf00c"
 metafile = true
 
 [[files]]
@@ -1412,7 +1412,7 @@ metafile = true
 
 [[files]]
 file = "mods/inventory-particles.pw.toml"
-hash = "acdb770c50199547d7fa305354159ede8b34f40eb2954cdeffa8775c92ebd433"
+hash = "921be35e4b795e1407f265a824cbac808c37e0459277681cc243bbe6eb8de50b"
 metafile = true
 
 [[files]]
@@ -1707,7 +1707,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "40ea8f866fbe03a1332a2afc05aab3a4ccbe9c818c18b7f563b23ad82b7b23ad"
+hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
 
 [[files]]
@@ -1722,7 +1722,7 @@ metafile = true
 
 [[files]]
 file = "mods/mossylib.pw.toml"
-hash = "6709b0b597696d356d737a21a1daaaff04dff783b4cd3d48dc9859466716f79d"
+hash = "813208ad77db8afe75e26d28714ca5d587a70ca634515422be9ae79919dcdc72"
 metafile = true
 
 [[files]]
@@ -1927,7 +1927,7 @@ metafile = true
 
 [[files]]
 file = "mods/rechiseled.pw.toml"
-hash = "6bee7be8af8f9247fbf84dcd1ec9af2adaa42e55d52ab8a5bfe9b6ff7c94da46"
+hash = "440c4c5250aff45a46601eaedf2a45d6f96f1ccdbce6c535d39248b4fa749697"
 metafile = true
 
 [[files]]
@@ -2062,7 +2062,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "8062a4b543571ca0ea341ca25b8e65da3ee447a125316ba8398e9539d41f578e"
+hash = "db09b78d9159698100a35ab1f3f512cb9954f1bc1b387eea429ccbbf168a96e0"
 metafile = true
 
 [[files]]
@@ -2122,7 +2122,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "93a4de9315a4bd5f342b66269db83901a24be69371c0a745bb9234726113cb3f"
+hash = "82f1baf56347ea529f44fecc494d7814be75673e2fe140e27b9bbde7a8181a16"
 metafile = true
 
 [[files]]
@@ -2232,7 +2232,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "be12c33e62c21f92406f85f7d95bb6c200e8e6feb59774a906a1637a1c72bce5"
+hash = "459e463fff8d14e1cb32b1e53b337408165ebf7a98be457f708d7ea3efb3a60b"
 metafile = true
 
 [[files]]
@@ -2723,7 +2723,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/animated-items.pw.toml"
-hash = "3eae18e725cb8eb6eeb3becd6a07a0a017a26335547f1193fe43779e59157956"
+hash = "45a7c4a1507313b1efa91d882278b75e66fa6ee75dde75427a10f4d3ad7db2d1"
 metafile = true
 
 [[files]]
