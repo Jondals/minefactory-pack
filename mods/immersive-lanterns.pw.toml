@@ -1,13 +1,13 @@
 name = "Toni's Immersive Lanterns"
-filename = "immersivelanterns-2.0.0+1.21.1-neoforge.jar"
+filename = "immersivelanterns-2.0.1+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vskzdsyT/versions/kYkOqL7H/immersivelanterns-2.0.0%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/vskzdsyT/versions/4kormJCu/immersivelanterns-2.0.1%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "74ec10f3127bd637f908255ac2ed4a5ab7ef3a5c398723cf365f82ff5f2356524a9d6d1e14070d7e04e1c83fa7c2fdbc2d7638ba8155e9967a40a1887dbfd2e7"
+hash = "209c4603dc7f9719e7ee25280cc95399d1d34e985d08fe46d306632c96cb5f1786e17b72a78b2104674e9b98b6e10a2e5113e45234b671aa82b3853b3d7eaddf"
 
 [update]
 [update.modrinth]
 mod-id = "vskzdsyT"
-version = "kYkOqL7H"
+version = "4kormJCu"

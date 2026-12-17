@@ -1,13 +1,13 @@
 name = "Spawn Animations"
-filename = "spawnanimations-v1.11.7-mc1.17-26.4.9-mod.jar"
+filename = "spawnanimations-v1.11.7+bump-mc1.17-26.4.9-mod.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zrzYrlm0/versions/2TCMyQ7o/spawnanimations-v1.11.7-mc1.17-26.4.9-mod.jar"
+url = "https://cdn.modrinth.com/data/zrzYrlm0/versions/inQuuNtf/spawnanimations-v1.11.7%2Bbump-mc1.17-26.4.9-mod.jar"
 hash-format = "sha512"
-hash = "1df6e165691ac9f364d9f5cc13cc8ad8b445ae2b4a4160485194d15c7a874ff8545ca1818899bcc2f2b8cf0cb2b05df836bc3f06d6d70dcfb811c47928f5770e"
+hash = "c91d90a61d1e29272c0723ccd1cea169c6f222e16148f670e97f82032ec8b956b4008f8c6602c4b2e2fd86b753652df078aa36c7538b27aa658fc524fb88f6d8"
 
 [update]
 [update.modrinth]
 mod-id = "zrzYrlm0"
-version = "2TCMyQ7o"
+version = "inQuuNtf"

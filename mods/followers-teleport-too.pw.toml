@@ -1,13 +1,13 @@
 name = "Followers Teleport Too"
-filename = "followersteleporttoo-1.21.1-3.2.jar"
+filename = "followersteleporttoo-1.21.1-3.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/E5YVNsbH/versions/paVu3Lrc/followersteleporttoo-1.21.1-3.2.jar"
+url = "https://cdn.modrinth.com/data/E5YVNsbH/versions/skpZQtJZ/followersteleporttoo-1.21.1-3.3.jar"
 hash-format = "sha512"
-hash = "3311150fa99be180de3ba1863d02f95e109f9ea55c023972a63078d945cae2397fea14ed53d37a37e4f9a2265f7e31313752095767f5d11bb938b6da45707724"
+hash = "e841177ad4b0915304c5a7d9ecea0c776f95ce4b51e701fa2e3ea54cfc69871e8f8387da6b8ad5b049ab7b9418ef48cdc48ef1fd87a899be1f5fd3d0ec053abb"
 
 [update]
 [update.modrinth]
 mod-id = "E5YVNsbH"
-version = "paVu3Lrc"
+version = "skpZQtJZ"

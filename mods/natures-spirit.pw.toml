@@ -1,13 +1,13 @@
 name = "Nature's Spirit"
-filename = "natures_spirit-2.3.2-1.21.1.jar"
+filename = "natures_spirit-neoforge-1.21-2.4.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WBvnqHfV/versions/EQReaqUo/natures_spirit-2.3.2-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/WBvnqHfV/versions/XZJTOmL2/natures_spirit-neoforge-1.21-2.4.2.jar"
 hash-format = "sha512"
-hash = "31227b3bb608a2805c625e7bb0f6b1780c66530424c05f389cffa48c32fa2df090c794feb3fa0dc571a00e335843f5545a3ae1e0e0316e51c2f655a74c66a9bf"
+hash = "542813081f5dbae6b51668b050f6aee7be4f51d589416964b88bdf35127a20e16ea96fe3471c8f248e698f496818f7871ba0c44c881048cd0e5075790ec41d2a"
 
 [update]
 [update.modrinth]
 mod-id = "WBvnqHfV"
-version = "EQReaqUo"
+version = "XZJTOmL2"
