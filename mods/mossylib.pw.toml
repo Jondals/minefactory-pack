@@ -1,13 +1,13 @@
 name = "MossyLib"
-filename = "MossyLib-2.1.1+1.21.1+neoforge.jar"
+filename = "MossyLib-2.2.0+1.21.1+neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ffLDUGbm/versions/UDPSaRRo/MossyLib-2.1.1%2B1.21.1%2Bneoforge.jar"
+url = "https://cdn.modrinth.com/data/ffLDUGbm/versions/CzbKyvW0/MossyLib-2.2.0%2B1.21.1%2Bneoforge.jar"
 hash-format = "sha512"
-hash = "1bbde7a2ecc0247d62ce52417f01eeb7854b85de10a967762e7ca834092e67c7a1126d74f97e0ca5c1d02d2176a82a639d1093b20f3396d168c2521df66d32b8"
+hash = "4b2a55e3553bf332c6be924c426649ef78ad1c3e94c9ca8b7f0a1099ae3bbde6b2e2984f33c9249b1acdbe2948d1c5a6247408b7545d4fe455d6cb1c406101f4"
 
 [update]
 [update.modrinth]
 mod-id = "ffLDUGbm"
-version = "UDPSaRRo"
+version = "CzbKyvW0"
